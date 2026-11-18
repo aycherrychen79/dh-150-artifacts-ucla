@@ -10,8 +10,8 @@ accent_color: "#0b5d7a"                # optional: any hex color for links and b
 
 # IMPORTANT. CHANGE ME: put a slash, then your repository name exactly.
 # Example: if your repository is called dh150-red-team, write "/dh150-red-team"
-baseurl: "/YOUR-REPOSITORY-NAME"
-url: ""
+baseurl: "/dh-150-artifacts-ucla"
+url: "https://github.com/aycherrychen79/dh-150-artifacts-ucla"
 
 # ------------------------------------------------------------
 # Everything below can be left alone.
