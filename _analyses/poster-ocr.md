@@ -3,164 +3,123 @@ title: Reading the words without losing the warning
 permalink: /analyses/poster-ocr/
 task_type: Transcription (OCR)
 artifact: Obey cancer’s danger signals
-tool: Tesseract 5.5.0
-reference_heading: Reference transcription
-manual_approach: A 97-word draft of the poster’s main message, prepared with AI assistance from the source image. Independent human verification is pending.
-manual_result: Scores are provisional until the reference is checked by a human reader.
-prompt_settings: The classroom workflow was tested on the original, grayscale and thresholded image with automatic page segmentation (PSM 1). A sparse-text setting (PSM 11) was then tested after the first outputs showed omissions.
-ai_result: The initial run missed a complete breast-lump warning. A layout adjustment recovered it, but the heading still contained an error.
-metric: Word and character error rates against the same 97-word draft reference, plus inspection of omitted warnings and commands.
-norm: The full source image and a fixed reference transcription, with the scored regions and normalization rules documented. There is no independently verified human baseline yet, and no arbitrary pass mark.
-guardrails: Keep the image beside the transcript; review every numbered warning and the main commands; retain raw outputs; document layout changes.
-verdict: Useful for a draft transcription, with human review before publication.
+tool: Tesseract 5.3.4 and Gemini (requested model gemini-3.5-flash-lite)
+reference_heading: Human-checked reference text
+manual_approach: I checked and confirmed the poster’s 97-word main message against the source image. ChatGPT prepared the initial transcription; I confirmed it before the final scoring run.
+manual_result: The reference covers the title, referral instruction, six numbered warnings, sponsor and closing instruction.
+prompt_settings: I used the classroom OCR lab. Tesseract read the grayscale, blurred and black-and-white image with the original automatic layout setting (PSM 1). Gemini received the original image and a request for an exact transcription.
+ai_result: Tesseract had a 32.99% word error rate and 16.64% character error rate. Gemini had 0% on both measures for the normalized main text.
+metric: Word and character error rates against the same checked 97-word reference, followed by close reading of missing or altered instructions.
+norm: The source poster and one student-checked reference. Both outputs exclude the final production-credit line for scoring; case, punctuation and whitespace are normalized. No arbitrary pass mark is used.
+guardrails: Retain the image and raw outputs; check negation, numbered warnings and referral instructions; distinguish transcription accuracy from visual interpretation.
+verdict: Gemini matched the checked main text in this run. Tesseract needs correction before publication; both workflows require review on further posters.
 ---
 
 [Return to the poster]({{ '/artifacts/obey-danger-signals/' | relative_url }})
 
-## What the test covered
+## What I compared
 
-Optical character recognition, or OCR, is useful here because the archive needs searchable text as well as images. The test used the full poster, not a short sentence selected from it. It compared Tesseract 5.5.0 on the unchanged color image, a grayscale version, and the classroom notebook’s grayscale, Gaussian blur, and Otsu-threshold pipeline. The first three runs used the lab’s automatic page segmentation setting, PSM 1. A later, explicitly exploratory run used PSM 11, which is intended for scattered text. It was added after the initial outputs showed large omissions.
+I used the classroom OCR lab to compare two ways of extracting text from Harry Herzog’s poster. Tesseract read a version processed through grayscale conversion, Gaussian blur and Otsu thresholding. I kept the lab’s original automatic page-layout setting, PSM 1. Gemini received the original uploaded image and a prompt asking it to transcribe the words exactly, without correcting spelling or adding commentary. The saved notebook records Tesseract 5.3.4 and requests the Gemini model `gemini-3.5-flash-lite`.
 
-The comparison uses a 97-word draft transcription of the main message. Five fixed regions cover the heading, instruction, six warnings, sponsor, and closing instruction. The tiny production credit, signature, and WPA seal are outside that scoring scope. All runs processed the whole image; word-box coordinates were used afterward to score the same regions in a fixed reading order. Case and punctuation were normalized, and line-break hyphenation was joined. Words such as “not” and numbers were retained. Word error rate counts substitutions, deletions, and insertions relative to the reference; it is not the percentage of the poster’s meaning that is wrong. Character error rate was calculated separately with character tokens.
-
-The reference was prepared by the assistant from visual inspection and still needs independent human checking. The figures are therefore provisional comparisons against a draft reference, not established human-versus-AI accuracy. No Gemini result is included: the uploaded lab retrieves its credential from Colab userdata, which was not available in this runtime.
+The reference contains 97 words from the poster’s main message: its title, direction to visit a physician, six numbered warnings, institutional sponsor and closing instruction. ChatGPT prepared the first transcription. I then checked and confirmed the wording against the poster before calculating the final scores. This is one student-checked reference, rather than a comparison among several independent human transcribers.
 
 ## Results
 
-| Input and setting | Word error rate | Character error rate |
+| Tool and input | Word error rate | Character error rate |
 | --- | ---: | ---: |
-| Original color image, PSM 1 | 20.6% | 17.4% |
-| Grayscale, PSM 1 | 95.9% | 95.1% |
-| Classroom threshold pipeline, PSM 1 | 96.9% | 94.9% |
-| Original image, sparse-text PSM 11 (additional test) | 7.2% | 2.6% |
+| Tesseract, classroom black-and-white pipeline, PSM 1 | 32.99% | 16.64% |
+| Gemini, original image | 0.00% | 0.00% |
 
-## Why the omissions matter
+These numbers describe the main text after normalization. Case and punctuation were removed, whitespace was standardized, and words split by a hyphen across lines were joined. Numbers and words such as “not” were retained. Word error rate counts substitutions, deletions and insertions relative to the reference; character error rate makes the comparison at the character level. Neither percentage measures how much of the poster’s meaning has been preserved.
 
-The unchanged-image run had a word error rate of 20.6%. More important than the aggregate score, it omitted the complete breast-lump warning and the heading. The sparse-text follow-up reduced word error rate to 7.2% and recovered that warning. It still did not read the large word “OBEY” correctly. Some remaining errors affected list numbers or word boundaries rather than deleting an entire instruction. These cases should not all be treated as equally serious archival errors.
+The final line in each saved output belongs to the small production credit or its corresponding OCR noise. I excluded that line from both scoring copies because the credit is outside the 97-word reference. The unedited outputs remain below. This exclusion applies to these particular outputs, rather than being a general rule for removing the last line of every poster. Gemini’s 0% therefore means an exact match to the normalized main text, not a perfect reproduction of every printed mark or visual feature.
 
-The omissions connect directly to the interpretation of the artifact. If a searchable transcription loses the breast warning, a researcher using the transcription could miss evidence about how the poster addressed breast cancer. If it loses “OBEY,” the text record also loses a word that helps establish the poster’s commanding tone. Neither problem is captured adequately by saying that most words were recognized. The grayscale and threshold runs performed much worse under the fixed PSM 1 setting, so the classroom preprocessing cannot simply be assumed to improve this poster. The engine logs also flagged sparse text; this single test does not isolate a universal cause or prove that one setting will work across the collection.
+## Why the errors matter
 
-One distinction matters when interpreting these numbers. The initial output lost the whole sentence about a persistent lump or thickening, especially in the breast. That is a missing piece of subject information. The later output recovered that sentence but read “OBEY” as a stray character. This second error affects how the poster addresses its audience. A transcript that contains the warning signs but loses the command does not fully preserve the relationship between the public and medical advice that the exhibit analyzes.
+Tesseract recovered the breast-lump warning in this run, although it misspelled “thickening.” The important omissions occurred elsewhere. It did not retain the heading “OBEY cancer’s danger signals” or the referral instruction “Go to a physician if you have.” Those phrases tell the viewer how to use the list. Without them, a searchable transcript retains symptoms while losing the direction to take those observations to a doctor.
 
-Neither the overall error rate nor a literal phrase check is a complete measure of meaning. For example, “if you have” was sometimes joined into one word, and “Go” became “G0.” Those recognition errors affect the score, but they differ from losing an entire warning. The qualitative comparison therefore identifies what each error changes, rather than treating all errors as equally important.
+The closing instruction shows an even more specific problem:
+
+| Source wording | Tesseract output | Gemini output |
+| --- | --- | --- |
+| Do not wait for pain | of wait for pain | Do not wait for pain |
+
+The Tesseract version loses the explicit negation. It no longer clearly communicates the poster’s instruction to act before pain appears. It would be too strong to say that the garbled phrase becomes a coherent command to wait, but the original warning is no longer intact. This error matters more to my interpretation than an isolated misspelling because it changes the language that organizes the viewer’s response.
+
+The missing “OBEY” also affects the archive’s argument. That word gives the heading a commanding tone. A transcript can preserve many symptom terms while losing evidence of how the poster addresses its audience. Losing the referral instruction further weakens the connection between public observation and medical authority. Together, these omissions show why a general accuracy score is insufficient for deciding whether an OCR transcript represents this artifact well.
 
 ## Is it ready for this archive?
 
-For this artifact, Tesseract is useful for producing a draft transcription, but the tested outputs are not ready to publish automatically. The necessary guardrails are to keep the image available beside the text, check each numbered warning and the main commands, preserve raw output, and document any layout or preprocessing changes. The next validation step is for the student to correct or confirm the reference, rerun the recorded comparison if necessary, and check whether the same approach works on a second poster.
+Gemini preserved all the normalized main wording in this example. I can use that result to support a checked transcription, while keeping the full image visible so readers can examine typography, layout and imagery. The Tesseract output would need correction before it could serve as the archive’s published transcript. Its original output is useful as evidence of the tool’s limitations, rather than as a replacement for the source.
 
-<details><summary>Read the source wording and the unedited outputs</summary>
+This comparison evaluates the classroom workflows as used: Tesseract received a processed image and Gemini received the original. It does not isolate the recognition engines under identical image conditions, and one poster cannot establish performance across the collection. The next extension is to test another poster and ask whether the same workflows preserve its important commands. I also plan to develop the historical comparisons across the seven artifacts and integrate more scholarship into the final paper.
 
-<p>The source wording for warning 3 is: “ANY PERSISTENT LUMP OR THICKENING ESPECIALLY IN THE BREAST.” The original-image PSM 1 run omitted the whole warning; PSM 11 recovered it.</p>
+## Read the checked reference and raw outputs
 
-<h3>Original color image, PSM 1</h3>
-<pre class="transcription">Go to a physician
-iFyouhave . . .
+<details><summary>Checked 97-word reference text</summary>
+<pre class="transcription">OBEY cancer&#x27;s danger signals
 
-O ANY SORE THAT DOES NOT HEAL: PARTIC-
-ULARLY ABOUT THE TONGUE, MOUTH OR LIPS
+Go to a physician if you have
 
-| 2) PERSISTENT HOARSENESS THAT
+1 ANY SORE THAT DOES NOT HEAL PARTICULARLY ABOUT THE TONGUE MOUTH OR LIPS
+2 PERSISTENT HOARSENESS THAT LASTS LONGER THAN TWO WEEKS
+3 ANY PERSISTENT LUMP OR THICKENING ESPECIALLY IN THE BREAST
+4 PERSISTENT INDIGESTION DEVELOPING SUDDENLY IN MIDDLE LIFE
+5 ANY IRREGULAR BLEEDING OR DISCHARGE FROM ANY BODY OPENING
+6 SUDDEN CHANGES IN THE FORM OR RATE OF GROWTH OF A MOLE OR WART
+
+U.S. PUBLIC HEALTH SERVICE IN COOPERATION WITH THE AMERICAN SOCIETY FOR THE CONTROL OF CANCER
+
+Do not wait for pain</pre>
+</details>
+
+<details><summary>Unedited Tesseract output</summary>
+<pre class="transcription">( ANT SORE THAT COES ROT HEAL PARTIC~
+ULARLY ASQUT THE TONGUE, MOUTH OR LIPS
+
+Zz PERSISTENT HOARSENESS THAT
 LASTS LONGER THAN TWO WEEKS
 
-PERSISTENT INDIGESTION DEVEL-
-OPING SUDDENLY IN MIDDLE LIFE
-
-8 ANY IRREGULAR BLEEDING OR DIS-
-CHARGE FROM ANY BODY OPENING
-
-— 6) SUDDEN CHANGES IN THE FORM OR
-RATE OF GROWTH OF A MOLE OR WART
-
-U.S. PUBLIC HEALTH SERVICE IN COOPERATION WITH
-THE AMERICAN SOCIETY FOR THE CONTROL OF CANCER
-
-Do not wait for pain
-
-MAZE BY MCR PRDGETSS oN TRATION» net ee
-</pre>
-
-<h3>Grayscale, PSM 1</h3>
-<pre class="transcription">Go to a physician
-iFyouhave.. .
-
-</pre>
-
-<h3>Classroom threshold pipeline, PSM 1</h3>
-<pre class="transcription">Go te a physician
-iFyeouhave .. .
-
-</pre>
-
-<h3>Original image, sparse-text PSM 11 (additional test)</h3>
-<pre class="transcription">4
-
-cancer’s danger signals
-
-i
-
-G0 to a physician
-
-iF you have
-
-.
-
-.
-
-O ANY SORE THAT DOES NOT HEAL: PARTIC-
-
-ULARLY ABOUT THE TONGUE, MOUTH OR LIPS
-
-rz) PERSISTENT HOARSENESS THAT
-
-LASTS LONGER THAN TWO WEEKS
-
-AW
-
-ANY PERSISTENT LUMP OR THICK-
-
+TD any PERSISTENT LUMP OR THKK-
 ENING ESPECIALLY IN THE BREAST
 
-i
-
-PERSISTENT INDIGESTION DEVEL-
-
+44 PERSISTENT INDIGESTION DEVEL-
 OPING SUDDENLY IN MIDDLE LIFE
 
-ANY IRREGULAR BLEEDING OR DIS-
-
-|
-
+2D AMY IRREGULAR BLEEDING OR DIS-
 CHARGE FROM ANY BODY OPENING
 
-6) SUDDEN CHANGES IN THE FORM OR
-
-{h
-
+y SUDDEN CHANGES IN THE FORM OR
 RATE OF GROWTH OF A MOLE OR WART
 
-U.S. PUBLIC HEALTH SERVICE IN COOPERATION WITH
+US PUBLIC KEALTH SERVICE IN COOPERATION WITH
+THE AMAEPICAM SOCILTY FOR THE COMTAOL OF COMER
 
-THE AMERICAN SOCIETY FOR THE CONTROL OF CANCER
+of wait for pain
 
-ci)
+o2UNnN!l ennveye</pre>
+</details>
 
-ff
-
+<details><summary>Unedited Gemini output</summary>
+<pre class="transcription">OBEY cancer&#x27;s danger signals
+Go to a physician if you have . . .
+1 ANY SORE THAT DOES NOT HEAL - PARTICULARLY ABOUT THE TONGUE, MOUTH OR LIPS
+2 PERSISTENT HOARSENESS THAT LASTS LONGER THAN TWO WEEKS
+3 ANY PERSISTENT LUMP OR THICKENING ESPECIALLY IN THE BREAST
+4 PERSISTENT INDIGESTION DEVELOPING SUDDENLY IN MIDDLE LIFE
+5 ANY IRREGULAR BLEEDING OR DISCHARGE FROM ANY BODY OPENING
+6 SUDDEN CHANGES IN THE FORM OR RATE OF GROWTH OF A MOLE OR WART
+U.S. PUBLIC HEALTH SERVICE IN COOPERATION WITH THE AMERICAN SOCIETY FOR THE CONTROL OF CANCER
 Do not wait for pain
-
-DAWCE BY WCIO'S PHDRESS ONMANEETRATION - ROEAOL AAT PREECT
-</pre>
-
+MADE BY WPA FEDERAL ART PROJECT NYC</pre>
 </details>
 
 ## Method and records
 
-The five scoring regions and the normalization were fixed before the initial runs. Region order was standardized for comparison; the engine’s order within each region was retained. The original image was not altered, and no OCR wording was manually repaired before scoring. This was one poster, with one recorded result per condition. The sparse-text test was an exploratory adjustment after the initial omissions, not a held-out validation.
+The results below were recorded in my completed Colab notebook. The downloadable records preserve both raw outputs, final scores and the checked reference. The method record documents the different preprocessing, scoring scope and normalization. No recognized words were manually repaired in the scoring copies.
 
-- [Source image and reference scope]({{ '/artifacts/obey-danger-signals/' | relative_url }})
-- [Full results and region scores]({{ '/assets/data/poster-ocr-results.json' | relative_url }})
-- [Recorded protocol]({{ '/assets/data/poster-ocr-protocol.json' | relative_url }})
-- [Tesseract’s guidance on image quality and page segmentation](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html)
-- [JiWER’s documentation on word and character transformations](https://jitsi.github.io/jiwer/reference/transforms/)
+An earlier assistant-run pilot used a different runtime and scoring method. It remains in the repository’s earlier revision history; its scores and missing-breast-warning example are not the results of this student-run comparison.
 
-This is one form of AI analysis. The comparison uses Tesseract’s learned recognition system; no Gemini run or independently completed student transcription is claimed.
+- [Checked reference text]({{ '/assets/data/poster-ocr-reference.txt' | relative_url }})
+- [Raw outputs and scores]({{ '/assets/data/poster-ocr-results.json' | relative_url }})
+- [Method and limitations]({{ '/assets/data/poster-ocr-protocol.json' | relative_url }})

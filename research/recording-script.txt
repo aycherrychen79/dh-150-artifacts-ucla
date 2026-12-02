@@ -1,33 +1,36 @@
 Recording script — Seeking Cancer Care
-374 spoken words. About 3.0–3.3 minutes before brief clicks. Aim for 3:15–3:45 with navigation.
-Directions in brackets are not spoken. Record your camera together with the screen share. Open the home page before recording.
+About four minutes with navigation. Directions in brackets are not spoken.
 
 [Start on the home page.]
 
-Hi everyone. My project is called Seeking Cancer Care. It’s an archive of seven cancer education posters made by New York’s WPA Federal Art Project around 1936 to 1938.
+Hi everyone! My project is called Seeking Cancer Care. It brings together seven cancer education posters made by New York’s WPA Federal Art Project around 1936 to 1938.
 
-A quick content note: the archive discusses cancer symptoms and historical treatment claims, but there are no graphic medical images.
+A quick content note: these posters discuss cancer symptoms and historical treatment claims, but there are no graphic medical images.
 
-My argument is that these posters make early action the viewer’s responsibility, while presenting recognized medical care as the reliable response. Their lists, numbers, and warnings teach people both when to seek help and whose advice to trust.
+My question is how these posters taught people when to seek help and whose medical advice to trust. My working argument is that they made early action the viewer’s responsibility, while directing that action toward recognized physicians and medical organizations.
 
 [Click Artifacts, then open “Obey cancer’s danger signals.”]
 
-Here are the seven posters. Today I’m opening Harry Herzog’s Obey cancer’s danger signals.
+This is Harry Herzog’s Obey cancer’s danger signals. The page includes the full poster, its creator, date, medium and source, followed by my interpretation and the main text.
 
-On the left is the full poster. Beside it are the date, medium, and source. Below are the description and my reading of how it fits the collection.
+The six numbered warnings turn a general message about cancer into changes a viewer could look for. But the instruction is “Go to a physician.” The viewer is asked to notice something, while a doctor is presented as the person who should interpret it.
 
-The poster gives viewers six warning signs to look for, including a persistent lump or thickening, especially in the breast. It ends with “Do not wait for pain.” That detail changes when someone is expected to act: they shouldn’t wait until they feel seriously ill.
+The closing line, “Do not wait for pain,” asks people to act before they necessarily feel seriously ill. And “OBEY” gives the advice a commanding tone. These details connect to other posters in the collection that warn against quacks or identify particular treatments as trustworthy.
 
-But the next step is “Go to a physician.” The poster asks viewers to recognize a warning, then bring it to a doctor. “OBEY” makes that instruction sound like an obligation.
+[Click “Read the OCR analysis and results.”]
 
-Another poster warns viewers about doctors who promise a cure. Together, they show that the public is expected to judge medical advice, while being guided toward particular sources of care.
+For the AI analysis, I used the classroom OCR lab to compare Tesseract and Gemini. ChatGPT helped prepare the initial reference transcription, and I checked and confirmed its wording against the poster before the final scoring run.
 
-[Click “Read the OCR analysis and results.” Scroll to Results, then Why the omissions matter.]
+Tesseract read the classroom’s processed black-and-white image. Gemini received the original image and a prompt asking for an exact transcription.
 
-For the AI analysis, I tested Tesseract, which turns an image into searchable text, using the classroom OCR workflow.
+[Scroll to Results.]
 
-The initial run missed the entire breast-lump warning. After adjusting the layout setting, that warning returned. The word error rate fell from about 21 percent to 7 percent. Those figures use a draft reference transcription that still needs my final check.
+Against the same 97-word main-text reference, Tesseract had a word error rate of about 33 percent and a character error rate of about 17 percent. Gemini had zero on both measures after normalization. That comparison excludes the small production credit and ignores differences in capitalization, punctuation and spacing. It describes this one example, rather than showing that Gemini is always accurate.
 
-The larger issue is what disappeared. Losing the breast warning could keep someone searching the transcript from finding that information. And even the improved version misread “OBEY,” which matters to my interpretation of the poster’s commanding tone.
+[Scroll to “Why the errors matter.”]
 
-I would use this tool to draft a transcript, with every warning and main instruction checked against the image before publication. The archive keeps the full poster beside its text so viewers can check both the information and how it was presented.
+The most interesting error is the final instruction. Tesseract changed “Do not wait for pain” into “of wait for pain,” losing the explicit negation. It also missed the heading and the direction to visit a physician.
+
+Those errors matter to my argument because they remove language that tells the viewer how to act. The transcript can retain symptom descriptions while losing the commands that connect those observations to medical care.
+
+Gemini preserved the main wording in this run, but I would still keep the image beside the transcript and check important instructions on every new poster. Next, I plan to test another artifact, strengthen the comparisons across the collection, and bring more historical scholarship into the final paper.

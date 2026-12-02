@@ -10,4 +10,4 @@ My argument is that their advice about early action also teaches a particular wa
 
 The seven exhibits preserve each poster’s full image and explain how its wording and design contribute to that argument. Start with [Obey cancer’s danger signals]({{ '/artifacts/obey-danger-signals/' | relative_url }}) and its [OCR comparison]({{ '/analyses/poster-ocr/' | relative_url }}).
 
-The archive currently includes one OCR pilot. Its reference transcription still needs human review; the remaining four analysis forms and the full final paper are in progress.
+The archive currently includes one completed OCR comparison using Tesseract and Gemini, with a student-checked reference transcription. The remaining four analysis forms and the full final paper are in progress.

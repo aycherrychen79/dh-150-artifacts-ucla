@@ -1,74 +1,18 @@
 {
-  "reference_status": "Assistant-prepared visual transcription, pending independent student/human verification. Provisional scores, not demonstrated human-versus-AI accuracy.",
-  "reference_frozen_before_ocr": true,
-  "scope": "All main public-message text, including six warning numbers and sponsor. Excludes artist signature, production credit and tiny WPA seal. Entire image is OCRed; fixed boxes only define scoring regions.",
-  "regions": [
-    {
-      "id": "heading",
-      "box": [
-        0,
-        0,
-        954,
-        180
-      ],
-      "reference": "OBEY cancer's danger signals"
-    },
-    {
-      "id": "instruction",
-      "box": [
-        450,
-        180,
-        950,
-        330
-      ],
-      "reference": "Go to a physician if you have"
-    },
-    {
-      "id": "warnings",
-      "box": [
-        440,
-        340,
-        950,
-        1010
-      ],
-      "reference": "1 ANY SORE THAT DOES NOT HEAL PARTICULARLY ABOUT THE TONGUE MOUTH OR LIPS\n2 PERSISTENT HOARSENESS THAT LASTS LONGER THAN TWO WEEKS\n3 ANY PERSISTENT LUMP OR THICKENING ESPECIALLY IN THE BREAST\n4 PERSISTENT INDIGESTION DEVELOPING SUDDENLY IN MIDDLE LIFE\n5 ANY IRREGULAR BLEEDING OR DISCHARGE FROM ANY BODY OPENING\n6 SUDDEN CHANGES IN THE FORM OR RATE OF GROWTH OF A MOLE OR WART"
-    },
-    {
-      "id": "sponsor",
-      "box": [
-        475,
-        1030,
-        950,
-        1105
-      ],
-      "reference": "U.S. PUBLIC HEALTH SERVICE IN COOPERATION WITH THE AMERICAN SOCIETY FOR THE CONTROL OF CANCER"
-    },
-    {
-      "id": "closing",
-      "box": [
-        240,
-        1120,
-        954,
-        1205
-      ],
-      "reference": "Do not wait for pain"
-    }
-  ],
-  "normalization": "Join alphabetic word breaks at hyphen-newline; lowercase; remove punctuation; collapse whitespace. Preserve numerals and negation words. Word and character tokenizations are distinct.",
-  "conditions": [
-    "source color image, unchanged",
-    "grayscale only",
-    "class lab: grayscale + GaussianBlur(5,5) + Otsu binary"
-  ],
-  "tesseract_config": "Initial three conditions: -l eng --oem 3 --psm 1. Follow-up: unchanged original with --psm 11, sparse text.",
-  "followup_rationale": "After inspecting the first three outputs, major omissions and page-segmentation warnings justified one sparse-text follow-up. This is an exploratory adaptation, not a held-out validation.",
-  "hypothesis_selection": "No post-hoc correction, no dictionary repair, no choosing best region from different conditions. Report all conditions.",
-  "region_aggregation": "Assign each recognized word to a predefined region by the center of its TSV box. Preserve engine order within regions; concatenate regions in predetermined reading order. This controls region order only, not recognition errors.",
-  "critical_check": "Six predeclared literal phrase checks, case/punctuation normalized; these are illustrative meaning-bearing units, not a validated clinical scoring scale.",
+  "source_notebook": "poster-ocr-colab.ipynb",
+  "scope": "97 words of main public message: heading, referral instruction, six numbered warnings, sponsor and closing instruction. Excludes small production credit, artist signature and seal.",
+  "reference_status": "Draft prepared with ChatGPT; checked and confirmed by Aoyu Chen against the source poster in conversation. One student-confirmed reference, not multiple independent annotators.",
+  "input": "Student uploaded Obey.png. Original input file bytes/hash are not included in this notebook record; the notebook retains a preview.",
+  "preprocessing": {
+    "Tesseract": "grayscale, GaussianBlur (5,5), Otsu threshold; --oem 3 --psm 1",
+    "Gemini": "Original uploaded image, without threshold preprocessing"
+  },
+  "scoring": "For these saved outputs only, remove each final nonempty line (production credit or corresponding OCR noise); lowercase; join alphabetic hyphen-newline word breaks; remove punctuation; collapse whitespace. Retain numbers and negation. Compute jiwer.wer and jiwer.cer separately.",
+  "comparison_type": "Classroom workflows as used, with different input preprocessing; not an isolated test of recognition engines on identical input images.",
   "limitations": [
-    "One poster, one run per condition; no claim about model performance in general.",
-    "No independent human reference yet.",
-    "No Gemini run: this lab obtains its key from Colab userdata; no key was available in this runtime.",
-    "Manual region boundaries assist evaluation; raw outputs and word boxes are retained."
+    "One poster and one saved output per tool.",
+    "Zero error applies only to the normalized, scoped text; not all visual content or all posters.",
+    "The requested Gemini model ID is recorded; a returned model version was not captured.",
+    "The earlier assistant-run pilot used a different runtime and scoring procedure; it is archived separately and not pooled with this comparison."
   ]
 }
