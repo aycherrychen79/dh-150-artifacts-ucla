@@ -10,7 +10,7 @@ layout: default
 
 <section class="compare" aria-label="Manual and AI results">
 <div class="side">
-<h2>Manual</h2>
+<h2>{{ page.reference_heading | default: "Manual" }}</h2>
 {% if page.manual_approach != blank %}{{ page.manual_approach | markdownify }}{% endif %}
 {% if page.manual_result != blank %}<p class="result">{{ page.manual_result }}</p>{% endif %}
 </div>

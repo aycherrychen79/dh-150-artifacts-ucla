@@ -1,13 +1,13 @@
 ---
 title: Home
 layout: home
-subtitle: Six personal stories from the CDC’s Bring Your Brave campaign, and how they encourage young women to take action.
+subtitle: Seven New York WPA cancer education posters, c.1936–1938.
 ---
 
-Counting Cancer brings together six CDC personal-story entries: **Meagan, Jackie, Emily and Caroline, Cara, Charity, and Carletta**. They include women with breast cancer, women managing inherited risk, and a young woman whose breast lump was found to be benign.
+These posters tell viewers to notice symptoms, seek care early, and ask for reliable medical advice. Some use lists or numbers; others rely on a rooster, a clock, or a warning about quacks.
 
-The CDC uses these stories to address concerns that may make young women hesitate to seek information or care. The accounts explain why the issue may be relevant, show different ways to act, and make room for difficulty and asking for help. I argue that fear, hesitation, and imperfect outcomes are part of how the campaign encourages action.
+My argument is that their advice about early action also teaches a particular way to choose care. Viewers are asked to judge changes in their bodies and the credibility of a practitioner, while recognized doctors, treatments, and organizations are presented as the places to turn.
 
-Charity’s exhibit is the first completed entry. It includes the original video, a close reading of how the story addresses its audience, and the completed sentiment comparison. The other five exhibits and the final essay are still in progress.
+The seven exhibits preserve each poster’s full image and explain how its wording and design contribute to that argument. Start with [Obey cancer’s danger signals]({{ '/artifacts/obey-danger-signals/' | relative_url }}) and its [OCR comparison]({{ '/analyses/poster-ocr/' | relative_url }}).
 
-[Explore Charity’s exhibit]({{ '/artifacts/charity/' | relative_url }}) · [Read the sentiment analysis]({{ '/analyses/charity-sentiment/' | relative_url }})
+The archive currently includes one OCR pilot. Its reference transcription still needs human review; the remaining four analysis forms and the full final paper are in progress.

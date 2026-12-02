@@ -1,24 +1,21 @@
-# Counting Cancer — DH 150 archive
+# Seeking Cancer Care
 
-This site uses the DH 150 Jekyll template. GitHub Pages is configured for the repository root on `main`.
+A DH 150 archive using the professor’s Jekyll template and GitHub Pages.
 
-## Current content
+The current collection consists of seven New York WPA cancer posters, c.1936–1938. Each has an image, catalog record and interpretive note. The main interpretive notes total 1241 words, excluding metadata, transcripts and source lists.
 
-- One developed artifact entry: Charity’s CDC Bring Your Brave story, original video embed, and close reading.
-- One completed AI analysis form: the eight-passage manual–Gemini–VADER sentiment comparison, with separately identified follow-up diagnostics.
-- A project introduction and a clearly marked argument outline.
+The site includes one actual Tesseract OCR pilot. Its reference transcription was prepared with AI assistance and is awaiting independent human verification. The original and additional tests, raw outputs and limitations are identified. No Gemini result is claimed.
 
-The selected collection has six entries: Meagan; Jackie; Emily and Caroline (one joint entry); Cara; Charity; Carletta. The remaining five entries, four further analysis forms, and final paper are not complete. Visit `/checklist/` for approximate counts; it does not replace source review or the assignment rubric.
+Four further forms of analysis and the complete 1,500–2,000-word paper are still in progress. The current paper page is a comparative draft, not a finished final submission.
 
 ## Editing
 
-- Charity’s exhibit: `_artifacts/charity.md`.
-- Sentiment analysis: `_analyses/charity-sentiment.md`.
-- Home page: `index.md`.
-- Argument outline: `paper.md`.
+- Exhibits: `_artifacts/`
+- OCR analysis: `_analyses/poster-ocr.md`
+- Home: `index.md`
+- Essay draft: `paper.md`
+- Method records: `assets/data/poster-ocr-results.json` and `assets/data/poster-ocr-protocol.json`
 
-These can be edited on GitHub or through Pages CMS using `.pages.yml`. The two Charity files were renamed from the original template’s example filenames; their public URLs remain `/artifacts/charity/` and `/analyses/charity-sentiment/`.
+The earlier CDC work is retained under `research/previous-cdc/`, outside the published Jekyll collection. The template’s collections and page layouts are retained. An optional reference heading distinguishes a draft reference from a verified manual result.
 
-Keep `baseurl` as `/dh-150-artifacts-ucla` and `url` as `https://aycherrychen79.github.io`. In Settings → Pages, use `main` and `/ (root)` for deployment. Changes appear after a successful Pages build.
-
-Videos are embedded from their official source, with links to transcripts. Do not add full research recordings, API keys, or access credentials to this public repository.
+GitHub Pages uses `main` and the repository root. Keep `baseurl` as `/dh-150-artifacts-ucla` and `url` as `https://aycherrychen79.github.io`.

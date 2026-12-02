@@ -1,81 +1,17 @@
 ---
-title: Project checklist
+title: Project progress
 permalink: /checklist/
 layout: page
-subtitle: A live count of what your site contains, checked against the assignment.
+subtitle: Current work compared with the final assignment
 ---
-{%- assign n_art = site.artifacts | size -%}
-{%- assign art_words = 0 -%}
-{%- for a in site.artifacts -%}
-{%- assign w = a.content | strip_html | number_of_words -%}
-{%- assign art_words = art_words | plus: w -%}
-{%- endfor -%}
-{%- assign n_an = site.analyses | size -%}
-{%- assign an_words = 0 -%}
-{%- for a in site.analyses -%}
-{%- assign w = a.content | strip_html | number_of_words -%}
-{%- assign an_words = an_words | plus: w -%}
-{%- endfor -%}
-{%- assign n_types = site.analyses | map: "task_type" | compact | uniq | size -%}
-{%- assign paper = site.pages | where: "path", "paper.md" | first -%}
-{%- assign paper_words = paper.content | strip_html | number_of_words -%}
 
-<p>These counts are approximate. They count the main written text of each entry (the plaque or write-up), not the metadata fields, and the paper count includes headings and the works cited list. Use them as a rough guide, then check the assignment sheet. Sample entries count until you delete them.</p>
-
-<table class="checks">
-<thead>
-<tr><th scope="col">Requirement</th><th scope="col">Your site</th><th scope="col">Needed</th><th scope="col">Status</th></tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row">Number of artifacts</th>
-<td>{{ n_art }}</td>
-<td>5 to 20</td>
-<td>{% if n_art >= 5 and n_art <= 20 %}<span class="ok">Met</span>{% elsif n_art < 5 %}<span class="no">Too few</span>{% else %}<span class="no">Too many</span>{% endif %}</td>
-</tr>
-<tr>
-<th scope="row">Words in artifact plaques</th>
-<td>{{ art_words }}</td>
-<td>1000 or more</td>
-<td>{% if art_words >= 1000 %}<span class="ok">Met</span>{% else %}<span class="no">Not yet</span>{% endif %}</td>
-</tr>
-<tr>
-<th scope="row">Number of analyses</th>
-<td>{{ n_an }}</td>
-<td>5 or more</td>
-<td>{% if n_an >= 5 %}<span class="ok">Met</span>{% else %}<span class="no">Not yet</span>{% endif %}</td>
-</tr>
-<tr>
-<th scope="row">Different types of analysis</th>
-<td>{{ n_types }}</td>
-<td>5 or more</td>
-<td>{% if n_types >= 5 %}<span class="ok">Met</span>{% else %}<span class="no">Not yet</span>{% endif %}</td>
-</tr>
-<tr>
-<th scope="row">Words in analyses</th>
-<td>{{ an_words }}</td>
-<td>500 or more</td>
-<td>{% if an_words >= 500 %}<span class="ok">Met</span>{% else %}<span class="no">Not yet</span>{% endif %}</td>
-</tr>
-<tr>
-<th scope="row">Words in the paper</th>
-<td>{{ paper_words }}</td>
-<td>1500 to 2000</td>
-<td>{% if paper_words >= 1500 and paper_words <= 2000 %}<span class="ok">Met</span>{% elsif paper_words < 1500 %}<span class="no">Too short</span>{% else %}<span class="no">Too long</span>{% endif %}</td>
-</tr>
-</tbody>
-</table>
-
-<h2>Artifacts missing a creator or rights statement</h2>
-{%- assign missing = 0 -%}
-<ul>
-{%- for a in site.artifacts -%}
-{%- if a.creator == blank or a.rights == blank -%}
-{%- assign missing = missing | plus: 1 -%}
-<li><a href="{{ a.url | relative_url }}">{{ a.title }}</a></li>
-{%- endif -%}
-{%- endfor -%}
-</ul>
-{%- if missing == 0 -%}
-<p>None. Every artifact has both.</p>
-{%- endif -%}
+<p>This page records completion, not a predicted grade.</p>
+<table><thead><tr><th>Requirement</th><th>Current work</th><th>Status</th></tr></thead><tbody>
+<tr><td>5–20 artifacts</td><td>7 full-image exhibits</td><td>Within range</td></tr>
+<tr><td>At least 1000 words of object notes</td><td>1241 words of main interpretive notes, excluding metadata, transcripts and sources</td><td>Length met</td></tr>
+<tr><td>Five different AI analysis forms</td><td>One OCR pilot; four further forms remain</td><td>In progress</td></tr>
+<tr><td>At least 500 words of analysis</td><td>OCR discussion exceeds 500 words</td><td>Length met; remaining forms still required</td></tr>
+<tr><td>Manual–AI qualitative and quantitative comparison</td><td>Actual Tesseract outputs and provisional scores; independent human reference review is pending</td><td>In progress</td></tr>
+<tr><td>1500–2000-word humanities paper</td><td>Partial comparative draft</td><td>In progress</td></tr>
+<tr><td>Five academic sources, at least three humanities</td><td>Relevant publications located; full reading and integration remain</td><td>In progress</td></tr>
+</tbody></table>

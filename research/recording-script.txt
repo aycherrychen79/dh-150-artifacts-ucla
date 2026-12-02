@@ -1,0 +1,33 @@
+Recording script — Seeking Cancer Care
+374 spoken words. About 3.0–3.3 minutes before brief clicks. Aim for 3:15–3:45 with navigation.
+Directions in brackets are not spoken. Record your camera together with the screen share. Open the home page before recording.
+
+[Start on the home page.]
+
+Hi everyone. My project is called Seeking Cancer Care. It’s an archive of seven cancer education posters made by New York’s WPA Federal Art Project around 1936 to 1938.
+
+A quick content note: the archive discusses cancer symptoms and historical treatment claims, but there are no graphic medical images.
+
+My argument is that these posters make early action the viewer’s responsibility, while presenting recognized medical care as the reliable response. Their lists, numbers, and warnings teach people both when to seek help and whose advice to trust.
+
+[Click Artifacts, then open “Obey cancer’s danger signals.”]
+
+Here are the seven posters. Today I’m opening Harry Herzog’s Obey cancer’s danger signals.
+
+On the left is the full poster. Beside it are the date, medium, and source. Below are the description and my reading of how it fits the collection.
+
+The poster gives viewers six warning signs to look for, including a persistent lump or thickening, especially in the breast. It ends with “Do not wait for pain.” That detail changes when someone is expected to act: they shouldn’t wait until they feel seriously ill.
+
+But the next step is “Go to a physician.” The poster asks viewers to recognize a warning, then bring it to a doctor. “OBEY” makes that instruction sound like an obligation.
+
+Another poster warns viewers about doctors who promise a cure. Together, they show that the public is expected to judge medical advice, while being guided toward particular sources of care.
+
+[Click “Read the OCR analysis and results.” Scroll to Results, then Why the omissions matter.]
+
+For the AI analysis, I tested Tesseract, which turns an image into searchable text, using the classroom OCR workflow.
+
+The initial run missed the entire breast-lump warning. After adjusting the layout setting, that warning returned. The word error rate fell from about 21 percent to 7 percent. Those figures use a draft reference transcription that still needs my final check.
+
+The larger issue is what disappeared. Losing the breast warning could keep someone searching the transcript from finding that information. And even the improved version misread “OBEY,” which matters to my interpretation of the poster’s commanding tone.
+
+I would use this tool to draft a transcript, with every warning and main instruction checked against the image before publication. The archive keeps the full poster beside its text so viewers can check both the information and how it was presented.

@@ -2,19 +2,10 @@
 title: AI analyses
 permalink: /analyses/
 layout: page
-subtitle: Comparing human and AI readings of the stories.
+subtitle: What happens when a poster becomes searchable text?
 ---
-{%- if site.analyses.size == 0 -%}
-<p>No analyses yet. Add one in Pages CMS under AI analyses.</p>
-{%- else -%}
-<p>Choose an analysis below to see its results and discussion.</p>
-<div class="analysis-directory">
-{%- for a in site.analyses -%}
-<section>
-<h2>{{ a.title }}</h2>
-<p>{{ a.task_type }}. {{ a.ai_result }}</p>
-<p><a class="button" href="{{ a.url | relative_url }}">Read the full analysis and results →</a></p>
-</section>
-{%- endfor -%}
-</div>
-{%- endif -%}
+
+<p>The first analysis tests OCR on Herzog’s poster. It includes the actual outputs, provisional error rates and a discussion of which omissions matter to the archive. Four further forms of analysis are still to be completed.</p>
+{% for a in site.analyses %}
+<section><h2>{{ a.title }}</h2><p>{{ a.ai_result }}</p><p><a href="{{ a.url | relative_url }}">Read the full comparison</a></p></section>
+{% endfor %}

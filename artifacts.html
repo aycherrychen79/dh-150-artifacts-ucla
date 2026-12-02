@@ -2,15 +2,13 @@
 title: Artifacts
 permalink: /artifacts/
 layout: page
-subtitle: Personal stories from CDC’s Bring Your Brave campaign.
+subtitle: Seven posters about symptoms, early treatment and medical trust.
 ---
-{%- assign items = site.artifacts | sort: "order" -%}
-{%- if items.size == 0 -%}
-<p>No artifacts yet. Add one in Pages CMS under Artifacts.</p>
-{%- else -%}
+
+<p>All seven posters were produced in New York City by the WPA Federal Art Project, approximately 1936–1938. Each entry includes the full image, catalog information and a close reading. The dates follow the catalog records; a stamp on the back is not automatically the exact creation date.</p>
+{% assign items = site.artifacts | sort: "order" %}
 <div class="grid">
-{%- for a in items -%}
-{%- include artifact-card.html item=a -%}
-{%- endfor -%}
+{% for a in items %}
+{% include artifact-card.html item=a %}
+{% endfor %}
 </div>
-{%- endif -%}
