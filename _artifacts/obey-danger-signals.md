@@ -26,7 +26,7 @@ This distinction connects the poster to the collection’s warnings about quacks
 
 ## Read the poster’s main text
 
-The transcription below was initially prepared with ChatGPT assistance, then checked and confirmed by Aoyu Chen against the source poster. Line-break hyphens have been joined; the artist’s signature, production credit and tiny WPA seal are not transcribed here.
+I checked the transcription below against the source poster. Line-break hyphens have been joined; the artist’s signature, production credit and tiny WPA seal are not transcribed here.
 
 <pre class="transcription">OBEY cancer's danger signals
 

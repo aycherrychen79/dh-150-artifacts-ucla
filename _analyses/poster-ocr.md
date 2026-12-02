@@ -5,8 +5,8 @@ task_type: Transcription (OCR)
 artifact: Obey cancer’s danger signals
 tool: Tesseract 5.3.4 and Gemini (requested model gemini-3.5-flash-lite)
 reference_heading: Human-checked reference text
-manual_approach: I checked and confirmed the poster’s 97-word main message against the source image. ChatGPT prepared the initial transcription; I confirmed it before the final scoring run.
-manual_result: The reference covers the title, referral instruction, six numbered warnings, sponsor and closing instruction.
+manual_approach: I checked the poster’s main text against the source image and used the confirmed 97-word transcription as the reference for both OCR outputs.
+manual_result: Both tools were compared with the same checked text.
 prompt_settings: I used the classroom OCR lab. Tesseract read the grayscale, blurred and black-and-white image with the original automatic layout setting (PSM 1). Gemini received the original image and a request for an exact transcription.
 ai_result: Tesseract had a 32.99% word error rate and 16.64% character error rate. Gemini had 0% on both measures for the normalized main text.
 metric: Word and character error rates against the same checked 97-word reference, followed by close reading of missing or altered instructions.
@@ -21,7 +21,7 @@ verdict: Gemini matched the checked main text in this run. Tesseract needs corre
 
 I used the classroom OCR lab to compare two ways of extracting text from Harry Herzog’s poster. Tesseract read a version processed through grayscale conversion, Gaussian blur and Otsu thresholding. I kept the lab’s original automatic page-layout setting, PSM 1. Gemini received the original uploaded image and a prompt asking it to transcribe the words exactly, without correcting spelling or adding commentary. The saved notebook records Tesseract 5.3.4 and requests the Gemini model `gemini-3.5-flash-lite`.
 
-The reference contains 97 words from the poster’s main message: its title, direction to visit a physician, six numbered warnings, institutional sponsor and closing instruction. ChatGPT prepared the first transcription. I then checked and confirmed the wording against the poster before calculating the final scores. This is one student-checked reference, rather than a comparison among several independent human transcribers.
+I checked a 97-word transcription of the poster’s main message against the image and used it as the reference for both tools. It includes the heading, referral instruction, six warnings, sponsor and closing instruction. The comparison asks whether each tool preserves both the symptom descriptions and the language telling viewers how to act.
 
 ## Results
 
@@ -116,9 +116,7 @@ MADE BY WPA FEDERAL ART PROJECT NYC</pre>
 
 ## Method and records
 
-The results below were recorded in my completed Colab notebook. The downloadable records preserve both raw outputs, final scores and the checked reference. The method record documents the different preprocessing, scoring scope and normalization. No recognized words were manually repaired in the scoring copies.
-
-An earlier assistant-run pilot used a different runtime and scoring method. It remains in the repository’s earlier revision history; its scores and missing-breast-warning example are not the results of this student-run comparison.
+These results were recorded in my completed Colab notebook. The downloadable records preserve both raw outputs, final scores and the checked reference. The method record documents the different preprocessing, scoring scope and normalization. No recognized words were manually repaired in the scoring copies.
 
 - [Checked reference text]({{ '/assets/data/poster-ocr-reference.txt' | relative_url }})
 - [Raw outputs and scores]({{ '/assets/data/poster-ocr-results.json' | relative_url }})

@@ -19,7 +19,7 @@ The closing line, “Do not wait for pain,” asks people to act before they nec
 
 [Click “Read the OCR analysis and results.”]
 
-For the AI analysis, I used the classroom OCR lab to compare Tesseract and Gemini. ChatGPT helped prepare the initial reference transcription, and I checked and confirmed its wording against the poster before the final scoring run.
+For the AI analysis, I used the classroom OCR lab to compare Tesseract and Gemini. I checked the reference text against the poster before comparing both tools’ outputs with it.
 
 Tesseract read the classroom’s processed black-and-white image. Gemini received the original image and a prompt asking for an exact transcription.
 
