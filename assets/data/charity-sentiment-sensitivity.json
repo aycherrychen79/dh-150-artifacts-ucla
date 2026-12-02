@@ -1,0 +1,211 @@
+{
+  "purpose": "Follow-up checks by the AI assistant, separate from the student Colab run. Modified texts are diagnostic copies, not corrections to the source.",
+  "checked_on": "2026-12-01",
+  "nltk_version": "3.10.4",
+  "lexicon_sha256": "0aabac74cd95def2dbedc04ce55e39698d91113ffadb6d86b87dd337c4d2184d",
+  "threshold_provenance": "Both supplied AccessingAIandSentiment notebooks use compound >0.33 and <-0.33. Official VADER README documents typical cutoffs >=0.05 and <=-0.05. No saved score is at a boundary.",
+  "reproduction": [
+    {
+      "id": "P1",
+      "compound": 0.8779,
+      "manual": "neutral",
+      "class_cutoffs_0_33": "positive",
+      "documented_cutoffs_0_05": "positive"
+    },
+    {
+      "id": "P2",
+      "compound": -0.4767,
+      "manual": "neutral",
+      "class_cutoffs_0_33": "negative",
+      "documented_cutoffs_0_05": "negative"
+    },
+    {
+      "id": "P3",
+      "compound": -0.8176,
+      "manual": "negative",
+      "class_cutoffs_0_33": "negative",
+      "documented_cutoffs_0_05": "negative"
+    },
+    {
+      "id": "P4",
+      "compound": 0.5574,
+      "manual": "neutral",
+      "class_cutoffs_0_33": "positive",
+      "documented_cutoffs_0_05": "positive"
+    },
+    {
+      "id": "P5",
+      "compound": -0.9393,
+      "manual": "neutral",
+      "class_cutoffs_0_33": "negative",
+      "documented_cutoffs_0_05": "negative"
+    },
+    {
+      "id": "P6",
+      "compound": 0.5868,
+      "manual": "negative",
+      "class_cutoffs_0_33": "positive",
+      "documented_cutoffs_0_05": "positive"
+    },
+    {
+      "id": "P7",
+      "compound": 0.8074,
+      "manual": "positive",
+      "class_cutoffs_0_33": "positive",
+      "documented_cutoffs_0_05": "positive"
+    },
+    {
+      "id": "P8",
+      "compound": -0.8402,
+      "manual": "positive",
+      "class_cutoffs_0_33": "negative",
+      "documented_cutoffs_0_05": "negative"
+    }
+  ],
+  "threshold_check": {
+    "same_labels": 8,
+    "total": 8,
+    "manual_agreement_both_settings": 2
+  },
+  "local_wording_checks": [
+    {
+      "variant": "Original P1",
+      "text": "My name is Charity and I am 31 years old and I live in Washington, D.C. For fun I like to do stand up comedy.",
+      "scores": {
+        "neg": 0.0,
+        "neu": 0.619,
+        "pos": 0.381,
+        "compound": 0.8779
+      },
+      "label_class_cutoffs": "positive",
+      "effective_token_values": [
+        {
+          "token": "Charity",
+          "effective_valence": 1.8
+        },
+        {
+          "token": "fun",
+          "effective_valence": 2.3
+        },
+        {
+          "token": "like",
+          "effective_valence": 1.5
+        },
+        {
+          "token": "comedy",
+          "effective_valence": 1.5
+        }
+      ]
+    },
+    {
+      "variant": "P1 with only personal name Charity replaced by Alex",
+      "text": "My name is Alex and I am 31 years old and I live in Washington, D.C. For fun I like to do stand up comedy.",
+      "scores": {
+        "neg": 0.0,
+        "neu": 0.696,
+        "pos": 0.304,
+        "compound": 0.8074
+      },
+      "label_class_cutoffs": "positive",
+      "effective_token_values": [
+        {
+          "token": "fun",
+          "effective_valence": 2.3
+        },
+        {
+          "token": "like",
+          "effective_valence": 1.5
+        },
+        {
+          "token": "comedy",
+          "effective_valence": 1.5
+        }
+      ]
+    },
+    {
+      "variant": "Original P6",
+      "text": "Single. Never had children. And I was in the middle of chemo. After everything was over, it was a real shock to kind of like get back into, you know, normal life and trying to decide what was best for me.",
+      "scores": {
+        "neg": 0.058,
+        "neu": 0.8,
+        "pos": 0.142,
+        "compound": 0.5868
+      },
+      "label_class_cutoffs": "positive",
+      "effective_token_values": [
+        {
+          "token": "shock",
+          "effective_valence": -1.6
+        },
+        {
+          "token": "like",
+          "effective_valence": 1.207
+        },
+        {
+          "token": "best",
+          "effective_valence": 3.2
+        }
+      ]
+    },
+    {
+      "variant": "P6 with only filler kind of like removed",
+      "text": "Single. Never had children. And I was in the middle of chemo. After everything was over, it was a real shock to get back into, you know, normal life and trying to decide what was best for me.",
+      "scores": {
+        "neg": 0.064,
+        "neu": 0.833,
+        "pos": 0.103,
+        "compound": 0.3818
+      },
+      "label_class_cutoffs": "positive",
+      "effective_token_values": [
+        {
+          "token": "shock",
+          "effective_valence": -1.6
+        },
+        {
+          "token": "best",
+          "effective_valence": 3.2
+        }
+      ]
+    },
+    {
+      "variant": "P6 with only best replaced by right",
+      "text": "Single. Never had children. And I was in the middle of chemo. After everything was over, it was a real shock to kind of like get back into, you know, normal life and trying to decide what was right for me.",
+      "scores": {
+        "neg": 0.062,
+        "neu": 0.885,
+        "pos": 0.053,
+        "compound": -0.101
+      },
+      "label_class_cutoffs": "neutral",
+      "effective_token_values": [
+        {
+          "token": "shock",
+          "effective_valence": -1.6
+        },
+        {
+          "token": "like",
+          "effective_valence": 1.207
+        }
+      ]
+    },
+    {
+      "variant": "P6 with filler kind of like removed and best replaced by right",
+      "text": "Single. Never had children. And I was in the middle of chemo. After everything was over, it was a real shock to get back into, you know, normal life and trying to decide what was right for me.",
+      "scores": {
+        "neg": 0.069,
+        "neu": 0.931,
+        "pos": 0.0,
+        "compound": -0.3818
+      },
+      "label_class_cutoffs": "negative",
+      "effective_token_values": [
+        {
+          "token": "shock",
+          "effective_valence": -1.6
+        }
+      ]
+    }
+  ],
+  "limits": "These are local sensitivity checks. Replacing words can alter meaning. No Gemini rerun, independent annotator, cross-story generalization, or new analysis form is claimed. Effective token values include NLTK rules; the lexicon listing alone is not a record of actual contributions."
+}

@@ -9,7 +9,10 @@
       "manual": "neutral",
       "gemini": "neutral",
       "vader": "positive",
-      "vader_compound": 0.8779
+      "vader_compound": 0.8779,
+      "manual_uncertain": false,
+      "gemini_reason": "The speaker is simply introducing herself and her hobbies without strong emotional valence.",
+      "gemini_mixed": false
     },
     {
       "id": "P2",
@@ -17,7 +20,10 @@
       "manual": "neutral",
       "gemini": "neutral",
       "vader": "negative",
-      "vader_compound": -0.4767
+      "vader_compound": -0.4767,
+      "manual_uncertain": false,
+      "gemini_reason": "The passage describes a factual sequence of events regarding finding a lump and the initial medical advice.",
+      "gemini_mixed": false
     },
     {
       "id": "P3",
@@ -25,7 +31,10 @@
       "manual": "negative",
       "gemini": "negative",
       "vader": "negative",
-      "vader_compound": -0.8176
+      "vader_compound": -0.8176,
+      "manual_uncertain": false,
+      "gemini_reason": "The passage describes worsening conditions, being hospitalized, and the rapid, overwhelming progression of cancer.",
+      "gemini_mixed": false
     },
     {
       "id": "P4",
@@ -33,7 +42,10 @@
       "manual": "neutral",
       "gemini": "neutral",
       "vader": "positive",
-      "vader_compound": 0.5574
+      "vader_compound": 0.5574,
+      "manual_uncertain": false,
+      "gemini_reason": "It presents a matter-of-fact listing of the extensive medical treatments undergone and genetic test results.",
+      "gemini_mixed": false
     },
     {
       "id": "P5",
@@ -41,7 +53,10 @@
       "manual": "neutral",
       "gemini": "negative",
       "vader": "negative",
-      "vader_compound": -0.9393
+      "vader_compound": -0.9393,
+      "manual_uncertain": false,
+      "gemini_reason": "The speaker explicitly describes the genetic predispositions as scary, despite her proactive decisions.",
+      "gemini_mixed": true
     },
     {
       "id": "P6",
@@ -49,7 +64,10 @@
       "manual": "negative",
       "gemini": "negative",
       "vader": "positive",
-      "vader_compound": 0.5868
+      "vader_compound": 0.5868,
+      "manual_uncertain": false,
+      "gemini_reason": "The speaker expresses the difficulty and shock of transitioning back to normal life amidst challenging personal circumstances.",
+      "gemini_mixed": false
     },
     {
       "id": "P7",
@@ -57,7 +75,10 @@
       "manual": "positive",
       "gemini": "positive",
       "vader": "positive",
-      "vader_compound": 0.8074
+      "vader_compound": 0.8074,
+      "manual_uncertain": false,
+      "gemini_reason": "The speaker expresses a constructive, self-affirming outlook on using humor to cope and sharing her unique story.",
+      "gemini_mixed": false
     },
     {
       "id": "P8",
@@ -65,7 +86,11 @@
       "manual": "positive",
       "gemini": "positive",
       "vader": "negative",
-      "vader_compound": -0.8402
+      "vader_compound": -0.8402,
+      "manual_uncertain": false,
+      "gemini_reason": "The speaker conveys a sense of empowerment and purpose in using comedy to raise awareness about breast cancer.",
+      "gemini_mixed": false
     }
-  ]
+  ],
+  "provenance": "Labels, scores, explanations and uncertainty flags checked against the user-provided Charity_Analysis_Results.zip. Original labels remain unchanged after close reading."
 }

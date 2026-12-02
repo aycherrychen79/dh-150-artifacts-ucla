@@ -7,6 +7,7 @@ layout: default
 {% if page.order %}<p class="catno">No. {{ page.order }}</p>{% endif %}
 <h1>{{ page.title }}</h1>
 </header>
+{% if page.content_note != blank %}<p class="content-note"><strong>Content note:</strong> {{ page.content_note }}</p>{% endif %}
 <div class="artifact-grid">
 <div class="artifact-media">
 {%- if page.embed_url != blank -%}

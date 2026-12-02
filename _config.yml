@@ -48,3 +48,5 @@ defaults:
 markdown: kramdown
 exclude:
   - README.md
+  - research
+  - scripts

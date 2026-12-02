@@ -3,7 +3,7 @@ title: "Charity — There Isn’t Just One Face to Breast Cancer"
 permalink: /artifacts/charity/
 order: 1
 creator: "Centers for Disease Control and Prevention; narrated by Charity"
-date_created: "CDC story page: September 24, 2024; the video is a separate component"
+date_created: "Written CDC page: September 24, 2024. Video production date not established."
 medium: "Personal-story webpage with an accompanying video and official transcript"
 rights: "Official CDC video embedded from YouTube. Short transcript excerpts are used for commentary; no full recording is reuploaded."
 source_url: "https://www.cdc.gov/bring-your-brave/stories/charity.html"
@@ -16,24 +16,35 @@ tags:
   - decision-making
   - emotional support
   - humor
+content_note: "Breast cancer, surgery, fertility, and descriptions of serious illness. The video includes treatment-related imagery."
 ---
 
-**Content note:** Breast cancer, surgery, fertility, and descriptions of serious illness. The source video includes treatment-related imagery.
-
-[Watch the original CDC video](https://www.youtube.com/watch?v=FMY-3lS71Ek) · [Read the official transcript](https://www.cdc.gov/cancer/videos/breast/bringyourbrave/charity/one-face-to-breast-cancer/one-face-to-breast-cancer_AD_transcript.pdf) · [View the completed sentiment analysis]({{ '/analyses/charity-sentiment/' | relative_url }})
+[Watch the original CDC video](https://www.youtube.com/watch?v=FMY-3lS71Ek) · [Read the official transcript](https://www.cdc.gov/cancer/videos/breast/bringyourbrave/charity/one-face-to-breast-cancer/one-face-to-breast-cancer_AD_transcript.pdf) · [Read the sentiment analysis]({{ '/analyses/charity-sentiment/' | relative_url }})
 
 ## About this story
 
-Charity was diagnosed with breast cancer at twenty-seven. In this CDC video, she describes treatment, genetic testing, and her decision to have her ovaries removed. One moment comes after those medical events: she begins, “After everything was over,” and then describes the shock of returning to everyday life. The phrase sounds like an ending, but it introduces another difficult part of her experience. Finishing treatment did not mean that she immediately knew how to move forward.
+Charity was diagnosed with breast cancer at twenty-seven. Her CDC video describes treatment, genetic testing, and her decision to have her ovaries removed. One phrase stands out: “After everything was over.” It sounds like an ending, but it introduces the shock of returning to everyday life. There is still a decision to make about how to live afterward. Treatment gives the account a sequence of medical events without providing an equally clear emotional ending.
 
-Her written CDC story adds a related detail. Charity describes the loss of being able to have children while also saying that she has no regrets about her decision. Both statements matter. Reading only the second could make the decision seem straightforward; reading only the first could suggest that she wishes she had chosen differently. Together, they show that a decision can feel right and still involve loss.
+Her written CDC story adds that she feels loss about the possibility of having children and has no regrets about her decision. Reading these statements together matters. If we keep only the loss, we might make the decision sound regretted. If we keep only the lack of regret, we might overlook what it cost her. Her account allows both to remain true.
 
-Comedy becomes one way for Charity to talk about these experiences. Her written account describes humor as a way to express anger, frustration, anxiety, and sadness. The comedy is therefore more complicated than simply staying positive. This is why I pair her story with Carletta’s discussion of the pressure to appear brave or cheerful: both give us reasons to look beyond the emotional response a cancer story might be expected to offer.
+Comedy gives her a way to share these experiences. In the written story, she describes helping survivors express anger, frustration, anxiety, and sadness through humor. Calling the account positive simply because it includes comedy would miss what the comedy allows her to say.
 
-The video closes by encouraging viewers to speak with a doctor. That advice fits the campaign’s purpose, but Charity’s story gives it more depth. Taking action can lead to decisions whose effects continue long afterward. Including her full account in this archive helps us understand what the campaign’s message asks of the people who follow it.
+The video closes by encouraging viewers to speak with a doctor. Charity’s story helps us understand what can follow that first step. Her account belongs in this collection because it connects a decision to the adjustment and support that continue afterward.
 
-## Further reading and sources
+## How this fits the collection
 
-Mary K. DeShazer discusses how humor in breast cancer narratives can give women a way to tell their experiences on their own terms and question expectations of cheerfulness. Her discussion helps me read Charity’s use of comedy, although DeShazer does not discuss Charity herself. See *Mammographies: The Cultural Discourses of Breast Cancer Narratives* (University of Michigan Press, 2013), chapter 4, pp. 92–95. [Book and open text](https://doi.org/10.3998/mpub.5571825).
+I read Charity alongside Carletta, whose CDC page discusses support that makes room for feelings that are not always positive. These are experiences the campaign itself includes. My argument is that their accounts give the campaign’s idea of bravery a broader meaning: it can involve speaking about difficult feelings and accepting support, as well as making medical decisions. Cassie’s satisfaction with her preventive surgeries matters too; the archive needs to preserve differences between the stories, without assuming that every woman feels either resolved or uncertain.
 
-Sources consulted November 30, 2026: Charity’s written CDC story and the official video transcript. Details from the two versions are identified above. The date in the catalog refers to the written page. This exhibit discusses Charity’s experience; it is not medical advice.
+## Research behind this reading
+
+Mary K. DeShazer examines cancer narratives in which humor gives women a way to speak about fear and question demands for cheerfulness (*Mammographies*, pp. 92–95). This helps explain why comedy need not signal an uncomplicated recovery. Charity does not explicitly criticize the CDC or pink-ribbon culture, so I do not attribute that position to her.
+
+Kelly Pender’s *Being at Genetic Risk* shifts attention from choosing a risk-management option to the care practices involved in living with risk. This helps me connect Charity’s decision to what follows it. Pender’s introduction is the basis for this connection; she does not analyze Charity’s story.
+
+## Sources
+
+Centers for Disease Control and Prevention. “Personal Story: Charity.” *Bring Your Brave*, 24 Sept. 2024. [Written story](https://www.cdc.gov/bring-your-brave/stories/charity.html). The accompanying video and transcript are separate components; details from each are identified above. Sources rechecked 1 Dec. 2026. The date in the catalog refers to the written page.
+
+DeShazer, Mary K. *Mammographies: The Cultural Discourses of Breast Cancer Narratives*. University of Michigan Press, 2013, pp. 92–95. [Open text](https://doi.org/10.3998/mpub.5571825).
+
+Pender, Kelly. *Being at Genetic Risk: Toward a Rhetoric of Care*. Pennsylvania State University Press, 2018. Introduction. [Publisher’s introduction excerpt](https://www.psupress.org/books/titles/978-0-271-08210-3.html).
