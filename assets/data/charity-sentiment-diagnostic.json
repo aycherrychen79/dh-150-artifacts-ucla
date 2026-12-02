@@ -1,0 +1,210 @@
+{
+  "purpose": "Follow-up diagnostic check, distinct from the original student Colab run. Temporary modified strings test lexical sensitivity; they do not replace the source or alter the original agreement results.",
+  "nltk_version_used_here": "3.10.4",
+  "original_run_nltk_version_reported": "3.10.4",
+  "reproduction": "All eight original compound scores reproduced to four decimal places.",
+  "thresholds": {
+    "positive": ">0.33",
+    "negative": "<-0.33",
+    "neutral": "otherwise"
+  },
+  "original_scores_and_lexicon_tokens": [
+    {
+      "id": "P1",
+      "text": "My name is Charity and I am 31 years old and I live in Washington, D.C. For fun I like to do stand up comedy.",
+      "compound_reproduced": 0.8779,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "Charity",
+          "lexicon_valence": 1.8
+        },
+        {
+          "token": "fun",
+          "lexicon_valence": 2.3
+        },
+        {
+          "token": "like",
+          "lexicon_valence": 1.5
+        },
+        {
+          "token": "comedy",
+          "lexicon_valence": 1.5
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "text": "Around September of 2012, I felt a lump in my breast. I went to a doctor and they figured that I was young, that I should just probably keep an eye on it, if it got worse, come back.",
+      "compound_reproduced": -0.4767,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "worse",
+          "lexicon_valence": -2.1
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "text": "Gradually over time it was progressively getting worse. And about three days into being in the hospital, the cancer had eaten through my breast. I really didn’t have time to sit and think about what was going on, what was going to happen...",
+      "compound_reproduced": -0.8176,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "worse",
+          "lexicon_valence": -2.1
+        },
+        {
+          "token": "cancer",
+          "lexicon_valence": -3.4
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "text": "I went through, total, eight rounds of chemotherapy, double mastectomy, non skin sparing, and then I went through 33 rounds of radiation. I decided to get genetic testing and counseling and I tested positive for the BRCA2 mutation.",
+      "compound_reproduced": 0.5574,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "positive",
+          "lexicon_valence": 2.6
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "text": "I’m predisposed to breast cancer, ovarian cancer, skin, pancreatic and stomach cancer, which is scary in its own right. I decided to be proactive in my health. Having BRCA2, I made the decision to have both of my ovaries removed. That was a big decision for me to make.",
+      "compound_reproduced": -0.9393,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "cancer",
+          "lexicon_valence": -3.4
+        },
+        {
+          "token": "cancer",
+          "lexicon_valence": -3.4
+        },
+        {
+          "token": "cancer",
+          "lexicon_valence": -3.4
+        },
+        {
+          "token": "scary",
+          "lexicon_valence": -2.2
+        },
+        {
+          "token": "proactive",
+          "lexicon_valence": 1.8
+        }
+      ]
+    },
+    {
+      "id": "P6",
+      "text": "Single. Never had children. And I was in the middle of chemo. After everything was over, it was a real shock to kind of like get back into, you know, normal life and trying to decide what was best for me.",
+      "compound_reproduced": 0.5868,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "shock",
+          "lexicon_valence": -1.6
+        },
+        {
+          "token": "kind",
+          "lexicon_valence": 2.4
+        },
+        {
+          "token": "like",
+          "lexicon_valence": 1.5
+        },
+        {
+          "token": "best",
+          "lexicon_valence": 3.2
+        }
+      ]
+    },
+    {
+      "id": "P7",
+      "text": "Humor is my way of getting through difficult things. Always has been, probably always will be, and I felt like I needed to share that with other people. It felt like, I have a story that’s not really like anyone else’s.",
+      "compound_reproduced": 0.8074,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "Humor",
+          "lexicon_valence": 1.1
+        },
+        {
+          "token": "difficult",
+          "lexicon_valence": -1.5
+        },
+        {
+          "token": "like",
+          "lexicon_valence": 1.5
+        },
+        {
+          "token": "share",
+          "lexicon_valence": 1.2
+        },
+        {
+          "token": "like",
+          "lexicon_valence": 1.5
+        },
+        {
+          "token": "like",
+          "lexicon_valence": 1.5
+        }
+      ]
+    },
+    {
+      "id": "P8",
+      "text": "I think doing the comedy allows me to tell people that breast cancer just doesn’t happen to someone that’s 75 years old. You need to take your health seriously. Talk to your doctor. There isn’t just one face to breast cancer.",
+      "compound_reproduced": -0.8402,
+      "sentiment_bearing_tokens": [
+        {
+          "token": "comedy",
+          "lexicon_valence": 1.5
+        },
+        {
+          "token": "cancer",
+          "lexicon_valence": -3.4
+        },
+        {
+          "token": "seriously",
+          "lexicon_valence": -0.7
+        },
+        {
+          "token": "cancer",
+          "lexicon_valence": -3.4
+        }
+      ]
+    }
+  ],
+  "P4_diagnostic_variants": [
+    {
+      "variant": "Original P4",
+      "text": "I went through, total, eight rounds of chemotherapy, double mastectomy, non skin sparing, and then I went through 33 rounds of radiation. I decided to get genetic testing and counseling and I tested positive for the BRCA2 mutation.",
+      "scores": {
+        "neg": 0.0,
+        "neu": 0.902,
+        "pos": 0.098,
+        "compound": 0.5574
+      }
+    },
+    {
+      "variant": "P4 with only the word positive removed",
+      "text": "I went through, total, eight rounds of chemotherapy, double mastectomy, non skin sparing, and then I went through 33 rounds of radiation. I decided to get genetic testing and counseling and I tested for the BRCA2 mutation.",
+      "scores": {
+        "neg": 0.0,
+        "neu": 1.0,
+        "pos": 0.0,
+        "compound": 0.0
+      }
+    },
+    {
+      "variant": "P4 with positive replaced by negative",
+      "text": "I went through, total, eight rounds of chemotherapy, double mastectomy, non skin sparing, and then I went through 33 rounds of radiation. I decided to get genetic testing and counseling and I tested negative for the BRCA2 mutation.",
+      "scores": {
+        "neg": 0.101,
+        "neu": 0.899,
+        "pos": 0.0,
+        "compound": -0.5719
+      }
+    }
+  ],
+  "interpretive_limit": "Token deletion is a diagnostic perturbation of this sentence, not proof of general performance or an explanation of Gemini internal reasoning. Gemini reasons are reported output explanations. Human original labels are interpretive and may require revision."
+}

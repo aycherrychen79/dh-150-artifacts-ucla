@@ -10,7 +10,7 @@ layout: default
 <div class="artifact-grid">
 <div class="artifact-media">
 {%- if page.embed_url != blank -%}
-<div class="embed"><iframe src="{{ page.embed_url }}" title="{{ page.title }}" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed"><iframe src="{{ page.embed_url }}" title="{{ page.title }}" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 {%- elsif page.image != blank -%}
 <figure><img src="{% include media-url.html path=page.image %}" alt="{{ page.image_alt }}"></figure>
 {%- endif -%}

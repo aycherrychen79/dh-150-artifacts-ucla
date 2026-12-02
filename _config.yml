@@ -2,16 +2,16 @@
 # SITE SETTINGS: edit the three lines marked CHANGE ME.
 # ------------------------------------------------------------
 
-title: "Title of Our Archive"          # CHANGE ME: the name of your archive
-team: "Our Team Name"                  # CHANGE ME: your team name
-description: "One sentence about what this archive collects and why."
+title: "Counting Cancer"          # CHANGE ME: the name of your archive
+team: "Aoyu Chen"                  # CHANGE ME: your team name
+description: "Personal stories about decisions, emotions, and support in the CDC’s Bring Your Brave campaign."
 course: "DH 150, UCLA"
-accent_color: "#0b5d7a"                # optional: any hex color for links and buttons
+accent_color: "#111111"                # optional: any hex color for links and buttons
 
 # IMPORTANT. CHANGE ME: put a slash, then your repository name exactly.
 # Example: if your repository is called dh150-red-team, write "/dh150-red-team"
 baseurl: "/dh-150-artifacts-ucla"
-url: "https://github.com/aycherrychen79/dh-150-artifacts-ucla"
+url: "https://aycherrychen79.github.io"
 
 # ------------------------------------------------------------
 # Everything below can be left alone.
@@ -22,7 +22,7 @@ nav:
     url: /artifacts/
   - title: Analyses
     url: /analyses/
-  - title: Argument
+  - title: Argument draft
     url: /paper/
   - title: About
     url: /about/
