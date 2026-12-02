@@ -10,9 +10,9 @@ layout: default
 {% if page.content_note != blank %}<p class="content-note"><strong>Content note:</strong> {{ page.content_note }}</p>{% endif %}
 <div class="artifact-grid">
 <div class="artifact-media">
-{%- if page.embed_url != blank -%}
+{%- if page.embed_url and page.embed_url != "" -%}
 <div class="embed"><iframe src="{{ page.embed_url }}" title="{{ page.title }}" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-{%- elsif page.image != blank -%}
+{%- elsif page.image and page.image != "" -%}
 <figure><img src="{% include media-url.html path=page.image %}" alt="{{ page.image_alt }}"></figure>
 {%- endif -%}
 </div>
