@@ -22,18 +22,18 @@ tags:
 
 [Watch the original CDC video](https://www.youtube.com/watch?v=FMY-3lS71Ek) · [Read the official transcript](https://www.cdc.gov/cancer/videos/breast/bringyourbrave/charity/one-face-to-breast-cancer/one-face-to-breast-cancer_AD_transcript.pdf) · [View the completed sentiment analysis]({{ '/analyses/charity-sentiment/' | relative_url }})
 
-## Curatorial note
+## About this story
 
-Charity’s account follows a diagnosis at twenty-seven, treatment, genetic testing, and a decision to remove her ovaries. It also follows what happens when the treatment sequence ends. In the video, her phrase “After everything was over” introduces the shock of returning to everyday life. The medical events may have reached a stopping point, but deciding how to live afterward remains unfinished.
+Charity was diagnosed with breast cancer at twenty-seven. In this CDC video, she describes treatment, genetic testing, and her decision to have her ovaries removed. One moment comes after those medical events: she begins, “After everything was over,” and then describes the shock of returning to everyday life. The phrase sounds like an ending, but it introduces another difficult part of her experience. Finishing treatment did not mean that she immediately knew how to move forward.
 
-The written CDC entry keeps another tension visible. Charity describes loss around the possibility of having children and also says she has no regrets about her decision. These statements should be read together. Endorsing a decision does not erase its costs, and acknowledging those costs does not establish that she rejects it.
+Her written CDC story adds a related detail. Charity describes the loss of being able to have children while also saying that she has no regrets about her decision. Both statements matter. Reading only the second could make the decision seem straightforward; reading only the first could suggest that she wishes she had chosen differently. Together, they show that a decision can feel right and still involve loss.
 
-Comedy gives Charity a way to share that experience. Her story does not establish that humor makes illness uncomplicated or uniformly positive. The written entry explicitly connects humor with expressing anger, frustration, anxiety, and sadness. This helps explain why her account belongs beside Carletta’s discussion of pressure to appear brave or positive.
+Comedy becomes one way for Charity to talk about these experiences. Her written account describes humor as a way to express anger, frustration, anxiety, and sadness. The comedy is therefore more complicated than simply staying positive. This is why I pair her story with Carletta’s discussion of the pressure to appear brave or cheerful: both give us reasons to look beyond the emotional response a cancer story might be expected to offer.
 
-For this archive, Charity’s significance lies in how a campaign’s invitation to act accommodates a story of continuing emotional work. The video ends by encouraging viewers to speak with a doctor. Preserving the account that precedes that advice lets visitors encounter the difficult experience through which its message is made meaningful.
+The video closes by encouraging viewers to speak with a doctor. That advice fits the campaign’s purpose, but Charity’s story gives it more depth. Taking action can lead to decisions whose effects continue long afterward. Including her full account in this archive helps us understand what the campaign’s message asks of the people who follow it.
 
-## Research context and source versions
+## Further reading and sources
 
-Mary K. DeShazer’s *Mammographies: The Cultural Discourses of Breast Cancer Narratives* (University of Michigan Press, 2013), chapter 4, pp. 92–95, provides a framework for reading humor as a form of agency that can challenge expectations of cheerfulness. This is an interpretive connection; DeShazer does not study Charity. [Book and open text](https://doi.org/10.3998/mpub.5571825).
+Mary K. DeShazer discusses how humor in breast cancer narratives can give women a way to tell their experiences on their own terms and question expectations of cheerfulness. Her discussion helps me read Charity’s use of comedy, although DeShazer does not discuss Charity herself. See *Mammographies: The Cultural Discourses of Breast Cancer Narratives* (University of Michigan Press, 2013), chapter 4, pp. 92–95. [Book and open text](https://doi.org/10.3998/mpub.5571825).
 
-The written story page and the video transcript were consulted on November 30, 2026. Their content is distinguished throughout this exhibit. The page’s date is not presented as the video’s production date. These accounts describe Charity’s reported experience and do not offer medical advice.
+Sources consulted November 30, 2026: Charity’s written CDC story and the official video transcript. Details from the two versions are identified above. The date in the catalog refers to the written page. This exhibit discusses Charity’s experience; it is not medical advice.

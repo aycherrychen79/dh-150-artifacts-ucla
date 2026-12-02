@@ -4,14 +4,14 @@ permalink: /about/
 layout: page
 ---
 
-Counting Cancer is a DH 150 archival project by Aoyu Chen at UCLA. It examines six personal-story entries from the CDC’s Bring Your Brave campaign. The narrators include women with a breast cancer diagnosis and women managing inherited risk without a reported diagnosis; they are not all described as cancer survivors.
+Counting Cancer is a DH 150 project by Aoyu Chen at UCLA. It brings together six personal-story entries from the CDC’s Bring Your Brave campaign to examine how women describe breast cancer, inherited risk, and the decisions that follow. The collection includes women who have had cancer and women who discuss risk without reporting a diagnosis.
 
 ## Curation and sources
 
-Each exhibit identifies its narrator, publisher, format, source, and rights statement. Current written story pages and their embedded videos are distinct components. A webpage’s displayed date is not automatically treated as a video’s production date. The sentiment experiment uses Charity’s video transcript rather than the additional prose on her current webpage.
+Each entry credits the speaker and publisher and links to the original material. Some CDC story pages include both a written account and a video. These do not always contain the same details, so I identify which version I am discussing. The sentiment analysis, for example, uses Charity’s spoken account from the official video transcript. The date shown on her webpage is recorded separately from the video, whose production date has not been established here.
 
 ## AI use
 
-AI assisted with drafting and website code. The sentiment comparison reports the saved manual reference alongside Gemini and VADER outputs. The manual labels are interpretations, not objective ground truth. Model agreement, disagreement, safeguards, and limits are discussed in the analysis entry. No result is claimed for an experiment that has not been run.
+AI helped with drafting and website code. For the sentiment experiment, I compared the saved manual labels with outputs from Gemini and VADER. My labels are one reading of the story, and the analysis considers places where that reading may need to change. The results page explains the comparison, its limits, and the checks needed before using these tools in an archive.
 
 Original media and testimony remain credited to CDC and the named narrators. Videos are embedded from their official source rather than uploaded as copies.

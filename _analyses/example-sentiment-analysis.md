@@ -3,22 +3,22 @@ title: "Sentiment in Charity’s spoken account"
 permalink: /analyses/charity-sentiment/
 task_type: "Sentiment analysis"
 artifact: "Charity — There Isn’t Just One Face to Breast Cancer"
-tool: "Gemini gemini-3.5-flash-lite and NLTK VADER"
-prompt_settings: "Gemini receives the eight passages with surrounding narrative context and returns a positive, neutral, or negative label, an explanation, and a mixed/ambiguous flag. VADER scores passages separately; compound above +0.33 is positive, below -0.33 is negative, and otherwise neutral."
-manual_approach: "The complete spoken account was divided into eight consecutive passages. A student manual reference was saved before the Gemini results. Music, stage directions, and the emcee’s introduction were excluded."
-manual_result: "Four neutral, two negative, and two positive labels. One reader’s interpretation."
+tool: "Gemini (gemini-3.5-flash-lite) and VADER, through NLTK"
+prompt_settings: "Gemini read the eight passages together and supplied an emotion label, an explanation, and a flag for mixed or unclear feelings. VADER scored each passage separately using a word list and rules. Scores above +0.33 were labeled positive, below -0.33 negative, and the rest neutral."
+manual_approach: "I divided Charity’s complete spoken account into eight consecutive passages and saved the manual labels before seeing Gemini’s results. I left out music, stage directions, and the emcee’s introduction."
+manual_result: "Four neutral, two negative, and two positive labels. These are one reader’s judgments."
 ai_result: "Gemini matched 7/8 manual labels (87.5%). VADER matched 2/8 (25%)."
-metric: "Exact label agreement with the saved manual reference; qualitative review of what each label preserves or omits."
-norm: "Always selecting neutral, the most common manual label, matches 4/8 (50%). This descriptive majority-label baseline is calculated from this reference, not from an independent test set. Agreement does not establish objective accuracy. Readiness also requires preserved meaning, evidence for labels, and review of consequential disagreements."
-guardrails: "Save the manual reference first; retain the source passage; require a supporting quotation; permit mixed or uncertain labels; distinguish emotion from subjects such as surgery or decision-making; review labels before publication."
-verdict: "Ready with guardrails"
+metric: "How often each tool matched the manual label, followed by a closer reading of the disagreements."
+norm: "Labeling every passage neutral would match 4/8 manual labels (50%). This gives a simple baseline for these eight passages, not an independent test of either tool. A match with my reading does not necessarily mean a label is correct."
+guardrails: "Keep each passage beside its label, ask for supporting words from the source, allow mixed or uncertain feelings, and check the labels before adding them to the archive. Save the manual reading before seeing the AI results."
+verdict: "Useful for suggestions, with human review"
 ---
 
 [Return to Charity’s exhibit]({{ '/artifacts/charity/' | relative_url }})
 
 ## What was compared
 
-This experiment adapts the class sentiment workflow to Charity’s complete spoken account. It compares a saved student interpretation, Gemini’s contextual reading, and VADER’s lexicon-and-rule scores. The source is the [official CDC video transcript](https://www.cdc.gov/cancer/videos/breast/bringyourbrave/charity/one-face-to-breast-cancer/one-face-to-breast-cancer_AD_transcript.pdf), not the additional prose on the current story page.
+I used the class sentiment workflow to compare three readings of Charity’s complete spoken account: the saved manual labels, Gemini’s labels, and VADER’s scores. VADER uses a list of words with assigned emotional values, along with rules for combining them. The text came from the [official CDC video transcript](https://www.cdc.gov/cancer/videos/breast/bringyourbrave/charity/one-face-to-breast-cancer/one-face-to-breast-cancer_AD_transcript.pdf). The extra written material on her current webpage was not part of this experiment.
 
 | Passage | Manual | Gemini | VADER |
 | --- | --- | --- | --- |
@@ -31,29 +31,29 @@ This experiment adapts the class sentiment workflow to Charity’s complete spok
 | P7 | positive | positive | positive |
 | P8 | positive | positive | negative |
 
-The quantitative result is agreement with one manual reference. Gemini exceeds the 50% always-neutral baseline in this example; VADER falls below it. Eight passages from one account do not establish general model performance. The disagreement in passage five also shows why the reference itself must remain open to review.
+Gemini matched seven of the eight manual labels, while VADER matched two. Simply choosing neutral every time would match four. Gemini did better than that baseline here, but eight passages from one story cannot tell us how well it will do on other stories. We also need to check whether the manual labels make sense. Passage five is a good example.
 
 ## Passage five — fear and the decision to act
 
 > I’m predisposed to breast cancer, ovarian cancer, skin, pancreatic and stomach cancer, which is scary in its own right. I decided to be proactive in my health. Having BRCA2, I made the decision to have both of my ovaries removed. That was a big decision for me to make.
 
-The manual reference calls this passage neutral. That reading foregrounds the report of a decision. Gemini’s returned explanation foregrounds the explicit description of risk as scary; it selects negative and flags mixed feelings. On review, neutral underplays the stated fear. The fact that someone makes a decision does not establish a neutral or positive emotion.
+The saved manual label is neutral. This reading puts the emphasis on Charity explaining what she decided to do. Gemini instead points to her description of the risk as scary, labels the passage negative, and flags mixed feelings. Looking back at the passage, I think neutral gives too little weight to the fear she directly names. Making a decision does not mean that she feels neutral about it.
 
-A negative emotion label is defensible, but it should not become the entire archival description. The passage also gives an account of deciding to act. An archive needs to preserve both the fear and the decision’s significance. Separate subject tags can identify decision-making without using that action to cancel an explicitly negative feeling. This is a subsequent close reading of the labels, not a recovered record of unrecorded human reasoning. Gemini’s explanation is an output to evaluate, not a trace of its internal computation.
+That makes Gemini’s negative label reasonable. Still, it leaves out part of what we would want a visitor to understand: Charity is frightened and is also explaining her decision to act. A catalog entry could use an emotion label alongside a separate tag for decision-making, with the passage available to read. My explanation here is a later reading of the saved results; the original record does not tell us every reason behind the manual choice. Likewise, Gemini’s explanation tells us what it reported, not how its internal computation worked.
 
-## Passage four — a medical term becomes a positive score
+## Passage four — what does “positive” mean here?
 
-In passage four, Charity lists chemotherapy, surgery, radiation, and a genetic test result. The manual reference and Gemini call it neutral; VADER calls it positive. A follow-up diagnostic using NLTK 3.10.4 reproduced all eight original compound scores. In this passage, “positive,” describing a genetic test result, was the only sentiment-bearing token. Its lexicon valence was +2.6.
+In passage four, Charity lists chemotherapy, surgery, radiation, and a genetic test result. The manual label and Gemini’s label are neutral, but VADER calls it positive. I checked this result using NLTK 3.10.4 and reproduced all eight original compound scores. In passage four, the only word carrying a sentiment value was “positive,” which refers to the test result. VADER’s word list assigns it a value of +2.6.
 
-Removing only that word in a temporary diagnostic string changed the compound score from +0.5574 to 0.0000, changing the class from positive to neutral under the original thresholds. This supports a specific explanation: this passage’s positive score is triggered by a medical term rather than an explicit statement of positive feeling. The original passage and original labels remain unchanged. This deletion is a local diagnostic check, not evidence of the tool’s performance on every medical text.
+To test its effect, I removed only that word from a temporary copy of the passage. The compound score fell from +0.5574 to 0.0000, changing the label from positive to neutral under the same thresholds. So we can explain this particular result: VADER treats the medical use of “positive” as a sign of positive feeling. This check does not show that it fails on every medical text. The original passage, scores, and labels are all kept in the linked records.
 
 ## Evaluation for archival use
 
-These results support using AI as a source of reviewable suggestions. They do not justify publishing emotional labels without checking them against the source. Require a supporting quotation, allow mixed or uncertain feelings, and preserve the complete account so that a label does not replace the testimony. A label that obscures meaning matters more than a convenient agreement percentage.
+For this archive, I would use AI to suggest labels for review. Gemini’s disagreement helped me reconsider the neutral label, and the VADER check exposed a problem with a medical term. Both were useful findings. Before publishing a label, I would ask which words support it, whether the passage contains mixed feelings, and what the label leaves out. Visitors should still be able to read the account themselves.
 
-The comparison has one human reference, and its three-category labels are interpretive. Gemini received surrounding narrative context, while VADER scored passages separately. The tools were evaluated as used in this workflow, rather than under identical context conditions. No audio tone, facial expression, or editing was analyzed.
+There are limits to this comparison. It uses one human reading and only three emotion categories. Gemini saw the surrounding narrative, while VADER scored each passage separately, so this was not a test under identical conditions. It also analyzed text rather than Charity’s voice, facial expressions, or the video’s editing.
 
-The humanities interpretation and AI evaluation connect here: the exhibit argues that proactive decisions can coexist with fear and continuing emotional work. The experiment asks whether a cataloging label preserves those distinctions or flattens them.
+This matters for the larger project because Charity’s story shows that taking action can involve fear and loss as well as confidence. If the archive reduces her account to one emotional label, it can lose the very details that make the story worth reading.
 
 ## Records and references
 
