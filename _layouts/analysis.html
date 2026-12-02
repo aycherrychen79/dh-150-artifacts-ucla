@@ -15,7 +15,7 @@ layout: default
 {% if page.manual_result != blank %}<p class="result">{{ page.manual_result }}</p>{% endif %}
 </div>
 <div class="side">
-<h2>AI</h2>
+<h2>OCR tools</h2>
 {% if page.tool != blank %}<p>Tool: {{ page.tool }}</p>{% endif %}
 {% if page.prompt_settings != blank %}{{ page.prompt_settings | markdownify }}{% endif %}
 {% if page.ai_result != blank %}<p class="result">{{ page.ai_result }}</p>{% endif %}
@@ -23,10 +23,10 @@ layout: default
 </section>
 
 <dl class="facts wide">
-{%- if page.metric != blank -%}<div><dt>Quantitative measure</dt><dd>{{ page.metric }}</dd></div>{%- endif -%}
-{%- if page.norm != blank -%}<div><dt>Norm for comparison</dt><dd>{{ page.norm | markdownify }}</dd></div>{%- endif -%}
-{%- if page.guardrails != blank -%}<div><dt>Guardrails</dt><dd>{{ page.guardrails | markdownify }}</dd></div>{%- endif -%}
-{%- if page.verdict != blank -%}<div><dt>Ready for use in archives?</dt><dd><strong class="verdict {{ page.verdict | slugify }}">{{ page.verdict }}</strong></dd></div>{%- endif -%}
+{%- if page.metric != blank -%}<div><dt>How I measured errors</dt><dd>{{ page.metric }}</dd></div>{%- endif -%}
+{%- if page.norm != blank -%}<div><dt>Comparison standard</dt><dd>{{ page.norm | markdownify }}</dd></div>{%- endif -%}
+{%- if page.guardrails != blank -%}<div><dt>Checks before use</dt><dd>{{ page.guardrails | markdownify }}</dd></div>{%- endif -%}
+{%- if page.verdict != blank -%}<div><dt>Would I use the transcript?</dt><dd><strong class="verdict {{ page.verdict | slugify }}">{{ page.verdict }}</strong></dd></div>{%- endif -%}
 </dl>
 
 <div class="prose">

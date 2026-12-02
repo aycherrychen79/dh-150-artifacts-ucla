@@ -16,12 +16,12 @@ tags:
 content_note: Historical discussion of cancer symptoms and treatment; no graphic medical imagery.
 ---
 
-A woman holding a medical emblem stands on a crab in this poster. The image makes the fight against cancer look organized and capable of support. The heading, “Don’t fight cancer alone,” might first sound like advice to turn to family or friends, but the text specifies another kind of help.
+The figure standing above a crab gives this poster an image of strength before the viewer reaches its advice. “Don’t fight cancer alone” could suggest turning to family or friends, but “Ask these agencies for advice” makes the intended support more specific. The list names medical societies, health departments, cancer committees and the Women’s Field Army of the American Society for the Control of Cancer.
 
-“Ask these agencies for advice” introduces a list of medical societies, health departments, cancer committees, and the Women’s Field Army of the American Society for the Control of Cancer. Reading the list changes the meaning of “alone.” The poster is directing viewers toward institutions that present themselves as sources of guidance.
+“Ask” gives the viewer a different task from “OBEY.” Someone who does not know what to do is offered a way to seek guidance. The named organizations make that next step more concrete than a general appeal to trust medicine. At the same time, the choice of helpers keeps the response within the network of institutions the poster recognizes.
 
-This makes it a useful final object in the collection. Earlier posters give reasons to notice symptoms, act promptly, and question certain promises. This one supplies places to ask for help. It gives the broader appeal a practical destination, though it does not explain costs, eligibility, or how easily a viewer could reach those organizations. The poster shows how assistance was represented, rather than proving that assistance was equally available to everyone.
+I placed this object last because it gives the collection’s earlier instructions a destination. The symptom poster asks readers to notice a change; the timing posters ask them to act; this one identifies places to ask for help. Its promise of support still has limits. The list does not explain costs, eligibility or how far a viewer might need to travel. It shows where the campaign wanted people to turn, while leaving the ease of reaching that help unanswered.
 
 ## Sources and image record
 
-[Library of Congress catalog](https://www.loc.gov/item/98518679/) and [source image file](https://commons.wikimedia.org/wiki/File:Don%27t_fight_cancer_alone_LCCN98518679.jpg). The catalog date is retained as a range where no exact creation year is established.
+[Library of Congress catalog](https://www.loc.gov/item/98518679/) and [source image file](https://commons.wikimedia.org/wiki/File:Don%27t_fight_cancer_alone_LCCN98518679.jpg).

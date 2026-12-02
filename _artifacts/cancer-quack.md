@@ -16,12 +16,12 @@ tags:
 content_note: Historical discussion of cancer symptoms and treatment; no graphic medical imagery.
 ---
 
-The word “BEWARE” dominates Max Plattner’s poster. Beneath it, a red face sits beside a list describing what a reputable physician does not do: promise a cure, demand advance payment, or advertise. The large warning gets attention; the smaller list gives viewers criteria they could apply to a practitioner.
+The large “BEWARE” puts the reader on alert before explaining what to look for. A red face appears beside the statement that a reputable physician does not promise a cure, demand advance payment, or advertise. The list makes trust something the viewer is supposed to evaluate through a practitioner’s behavior.
 
-The list complicates any simple claim that these posters ask the public to obey every doctor. Here, viewers are expected to judge a physician’s conduct. Trust is something the poster asks them to assess, even as its institutional footer identifies the authorities issuing that advice. The criteria belong to this historical poster; their meaning should not be transferred unchanged to present-day care.
+This complicates the commanding “OBEY” on Herzog’s poster. The public is not simply told to accept anyone calling themselves a doctor. Here, viewers are given reasons to question one. At the same time, the prominent U.S. Public Health Service name identifies who is issuing these standards. The poster asks people to judge a practitioner while presenting an institution as a guide to that judgment. These are historical criteria; the poster does not establish rules for evaluating present-day care.
 
-The warning about a promised cure is particularly important beside Early is the watchword. One poster says early cancer can be cured; the other makes a guarantee of cure a reason for suspicion. Possibility and certainty are being separated. This gives the collection a more specific argument about hope: encouraging people to seek treatment does not require treating a practitioner’s certainty as proof of credibility.
+The warning against a promised cure matters beside Early is the watchword, which says early cancer “can be cured.” There is a difference between offering a possibility and guaranteeing a result. Read together, the posters suggest that trustworthy care need not come with certainty. This gives the collection’s hopeful language a limit: a promise that sounds reassuring can itself become a reason for suspicion.
 
 ## Sources and image record
 
-[Library of Congress catalog](https://www.loc.gov/item/98518641/) and [source image file](https://commons.wikimedia.org/wiki/File:WPA_quack_poster.jpg). The catalog date is retained as a range where no exact creation year is established.
+[Library of Congress catalog](https://www.loc.gov/item/98518641/) and [source image file](https://commons.wikimedia.org/wiki/File:WPA_quack_poster.jpg).

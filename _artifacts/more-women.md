@@ -17,12 +17,12 @@ tags:
 content_note: Historical discussion of cancer symptoms and treatment; no graphic medical imagery.
 ---
 
-Alex Kallenberg’s poster addresses women through a comparison with men. Its headline announces that more women die of cancer, while repeated female and male figures turn the comparison into a visible pattern. The text below then moves from danger to possibility: it claims that 70 percent of the 35,000 women dying annually from breast and uterine cancer could be saved through timely treatment.
+Alex Kallenberg’s poster begins with a comparison: “More women die of cancer than do men.” Repeated female and male figures give that claim a visible form, while the large red area makes the warning about women stand out. The text below offers a reason to respond: it claims that 70 percent of the 35,000 women dying annually from breast and uterine cancer could be saved if treated in time.
 
-The two statements have different scopes. The headline concerns cancer deaths among women and men; the smaller text concerns deaths from two particular cancers. The second figure cannot be read as the percentage of all women who develop cancer, and the pictograms should not automatically be treated as a scale for that 70 percent.
+These statements do not describe the same group. The headline compares cancer deaths among women and men; the smaller text concerns deaths from two particular cancers. Reading the 70 percent as a share of all women with cancer would change the claim. This difference matters because the striking headline can easily become the part a viewer remembers.
 
-The shift from a broad comparison to potentially avoidable deaths gives the warning a purpose. Women are addressed as a group facing a particular danger, then offered a reason to act. In the collection, this poster shows how early-treatment advice could be directed toward a specific audience. Its figures remain historical campaign claims, rather than current medical information or proof of the campaign’s effect.
+The phrase “could be saved” also changes how the deaths are presented. They become possible losses that timely action might prevent, rather than simply a count of what has happened. Like the early-versus-late table in Stop cancer now, the statistic supports an appeal to act. Here that appeal addresses women directly. The poster does not explain the source of the estimate or the conditions needed to obtain treatment, so its numbers document the campaign’s argument rather than verify its medical promise.
 
 ## Sources and image record
 
-[Library of Congress catalog](https://www.loc.gov/item/98518551/) and [source image file](https://commons.wikimedia.org/wiki/File:More_women_die_of_cancer_than_do_men_LCCN98518551.jpg). The catalog date is retained as a range where no exact creation year is established.
+[Library of Congress catalog](https://www.loc.gov/item/98518551/) and [source image file](https://commons.wikimedia.org/wiki/File:More_women_die_of_cancer_than_do_men_LCCN98518551.jpg).

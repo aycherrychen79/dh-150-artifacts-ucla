@@ -16,11 +16,11 @@ tags:
 content_note: Historical discussion of cancer symptoms and treatment; no graphic medical imagery.
 ---
 
-Harry Herzog’s poster gives its audience a specific job: notice changes in the body and bring them to a physician. Six numbered warnings appear beside an illustrated figure, including persistent hoarseness and a lump or thickening, especially in the breast. The list translates a broad message about early treatment into things a viewer could look for.
+Harry Herzog’s poster asks viewers to notice changes in their bodies before they know what those changes mean. The six warnings include hoarseness lasting more than two weeks and a persistent lump or thickening, especially in the breast. Words about duration matter here. The list gives people a way to decide when an everyday change deserves attention.
 
-The large instruction at the bottom, “Do not wait for pain,” is especially important. Pain is a familiar reason to seek care, but the poster tells viewers to act before that familiar signal arrives. The heading “OBEY” makes this advice sound like an obligation. At the same time, “Go to a physician if you have” stops short of telling viewers to diagnose themselves. Recognizing a warning is presented as their responsibility; interpreting it requires a doctor.
+The sentence above it, “Go to a physician if you have,” explains what that attention should lead to. The viewer can recognize a warning without being expected to diagnose cancer. I read the body diagram and the lines connecting it to the list as a way of making the instructions easier to apply: the reader can move between a named symptom and a location on the illustrated body.
 
-This distinction connects the poster to the collection’s warnings about quacks and its lists of recognized treatments. The posters encourage people to take action, while directing that action toward particular forms of medical guidance.
+“Do not wait for pain” challenges a different possible reason for delaying care. A person might feel that nothing needs to be done until something hurts; the poster specifically rejects that threshold. The large “OBEY” also makes the viewer’s response sound like a duty. Alongside the posters about quacks and accepted treatments, this one shows how the campaign asks people to exercise judgment while directing that judgment toward a physician.
 
 [Read the OCR analysis and results]({{ "/analyses/poster-ocr/" | relative_url }})
 
@@ -45,6 +45,6 @@ Do not wait for pain</pre>
 
 ## Sources and image record
 
-[Library of Congress catalog](https://www.loc.gov/item/95505481/) and [source image file](https://commons.wikimedia.org/wiki/File:WPA-Cancer-Poster-Herzog.jpg). The catalog date is retained as a range where no exact creation year is established.
+[Library of Congress catalog](https://www.loc.gov/item/95505481/) and [source image file](https://commons.wikimedia.org/wiki/File:WPA-Cancer-Poster-Herzog.jpg).
 
 For historical context, Cory J. Pillen discusses the connection between public participation and medical expertise in *WPA Posters: A New Deal for Design* (2013 dissertation, printed pp.145–147). [Read the relevant study](https://asset.library.wisc.edu/1711.dl/W5P6RRWJ6NQEN8I/R/file-62ea3.pdf). The reading above applies that question to this poster’s particular instructions.

@@ -5,7 +5,7 @@ layout: page
 subtitle: What happens when a poster becomes searchable text?
 ---
 
-<p>The first analysis tests OCR on Herzog’s poster. It includes the actual outputs, provisional error rates and a discussion of which omissions matter to the archive. Four further forms of analysis are still to be completed.</p>
+<p>I compared Tesseract and Gemini on Herzog’s poster using the same checked text. The scores show differences in wording; the close reading asks what happens when a tool drops the instruction to visit a physician or loses “not” from a warning. This is one completed OCR example. Four further analysis forms remain.</p>
 {% for a in site.analyses %}
 <section><h2>{{ a.title }}</h2><p>{{ a.ai_result }}</p><p><a href="{{ a.url | relative_url }}">Read the full comparison</a></p></section>
 {% endfor %}

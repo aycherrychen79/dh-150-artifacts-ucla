@@ -2,7 +2,7 @@
 
 A DH 150 archive using the professor’s Jekyll template and GitHub Pages.
 
-The current collection consists of seven New York WPA cancer posters, c.1936–1938. Each has an image, catalog record and interpretive note. The main interpretive notes total 1241 words, excluding metadata, transcripts and source lists.
+The current collection consists of seven New York WPA cancer posters, c.1936–1938. Each has an image, catalog record and interpretive note. The main interpretive notes total 1406 words, excluding metadata, transcripts and source lists.
 
 The site includes one completed classroom OCR comparison using Tesseract and Gemini. The 97-word main-text reference was checked against the source poster. Tesseract scored 32.99% WER and 16.64% CER; Gemini scored 0% on both measures for the normalized main text. The analysis preserves the raw outputs, scoring scope and limitations.
 

@@ -3,56 +3,63 @@ title: Reading the words without losing the warning
 permalink: /analyses/poster-ocr/
 task_type: Transcription (OCR)
 artifact: Obey cancer’s danger signals
-tool: Tesseract 5.3.4 and Gemini (requested model gemini-3.5-flash-lite)
-reference_heading: Human-checked reference text
-manual_approach: I checked the poster’s main text against the source image and used the confirmed 97-word transcription as the reference for both OCR outputs.
-manual_result: Both tools were compared with the same checked text.
-prompt_settings: I used the classroom OCR lab. Tesseract read the grayscale, blurred and black-and-white image with the original automatic layout setting (PSM 1). Gemini received the original image and a request for an exact transcription.
-ai_result: Tesseract had a 32.99% word error rate and 16.64% character error rate. Gemini had 0% on both measures for the normalized main text.
-metric: Word and character error rates against the same checked 97-word reference, followed by close reading of missing or altered instructions.
-norm: The source poster and one student-checked reference. Both outputs exclude the final production-credit line for scoring; case, punctuation and whitespace are normalized. No arbitrary pass mark is used.
-guardrails: Retain the image and raw outputs; check negation, numbered warnings and referral instructions; distinguish transcription accuracy from visual interpretation.
-verdict: Gemini matched the checked main text in this run. Tesseract needs correction before publication; both workflows require review on further posters.
+tool: Tesseract 5.3.4 and Gemini
+reference_heading: Checked poster text
+manual_approach: I compared each tool’s output with the same 97-word transcription, which I checked against the poster.
+manual_result: The reference includes the six warnings and the instructions telling viewers when and where to seek help.
+prompt_settings: I followed the classroom lab. Tesseract read the processed black-and-white image. Gemini read the original image and was asked to copy its text exactly.
+ai_result: Tesseract missed the heading and the instruction to visit a physician. Gemini matched the checked main text after differences in case, punctuation and spacing were removed.
+metric: Word error rate counts the word changes needed to match the reference. Character error rate makes the comparison letter by letter, including spaces.
+norm: Both tools were scored against the same checked text. I excluded the small production credit and ignored differences in capitalization, punctuation and spacing.
+guardrails: Check the six warnings and the words telling viewers what to do. In this run, Tesseract lost “not” from “Do not wait for pain.” Keep the image beside the transcript so readers can also see the design.
+verdict: I would use Gemini’s checked main text for this poster. I would correct the Tesseract transcript before publishing it.
 ---
 
 [Return to the poster]({{ '/artifacts/obey-danger-signals/' | relative_url }})
 
-## What I compared
+## What I wanted to find out
 
-I used the classroom OCR lab to compare two ways of extracting text from Harry Herzog’s poster. Tesseract read a version processed through grayscale conversion, Gaussian blur and Otsu thresholding. I kept the lab’s original automatic page-layout setting, PSM 1. Gemini received the original uploaded image and a prompt asking it to transcribe the words exactly, without correcting spelling or adding commentary. The saved notebook records Tesseract 5.3.4 and requests the Gemini model `gemini-3.5-flash-lite`.
+This poster does more than name symptoms. It tells viewers to “OBEY,” visit a physician, and act without waiting for pain. I wanted to know whether OCR would preserve those instructions as well as the symptom list. If a transcript keeps the health terms but drops the directions, a reader searching the archive could find the right subject and still get an incomplete account of the poster’s message.
 
-I checked a 97-word transcription of the poster’s main message against the image and used it as the reference for both tools. It includes the heading, referral instruction, six warnings, sponsor and closing instruction. The comparison asks whether each tool preserves both the symptom descriptions and the language telling viewers how to act.
+I used the classroom lab to compare Tesseract and Gemini with a checked 97-word transcription. Tesseract received the image after grayscale conversion, blur and conversion to black and white. I kept the lab’s automatic layout setting, PSM 1. Gemini received the original image with a prompt asking it to copy the text exactly, without commentary or spelling corrections. The saved run used Tesseract 5.3.4 and requested `gemini-3.5-flash-lite`.
 
-## Results
+## What the scores show
 
-| Tool and input | Word error rate | Character error rate |
+| Tool | Word error rate | Character error rate |
 | --- | ---: | ---: |
-| Tesseract, classroom black-and-white pipeline, PSM 1 | 32.99% | 16.64% |
-| Gemini, original image | 0.00% | 0.00% |
+| Tesseract | 32.99% | 16.64% |
+| Gemini | 0.00% | 0.00% |
 
-These numbers describe the main text after normalization. Case and punctuation were removed, whitespace was standardized, and words split by a hyphen across lines were joined. Numbers and words such as “not” were retained. Word error rate counts substitutions, deletions and insertions relative to the reference; character error rate makes the comparison at the character level. Neither percentage measures how much of the poster’s meaning has been preserved.
+Tesseract’s word error rate represents 32 word edits against the 97-word reference. This does not mean that exactly one-third of the poster’s meaning disappeared. A missing word, an extra word and a misspelled word all contribute to the score. Their effects on a reader can be very different.
 
-The final line in each saved output belongs to the small production credit or its corresponding OCR noise. I excluded that line from both scoring copies because the credit is outside the 97-word reference. The unedited outputs remain below. This exclusion applies to these particular outputs, rather than being a general rule for removing the last line of every poster. Gemini’s 0% therefore means an exact match to the normalized main text, not a perfect reproduction of every printed mark or visual feature.
+Gemini matched the main text after the scoring code removed differences in capitalization, punctuation and spacing and joined words split by a hyphen across lines. The score still counts numbers and words such as “not.” Both scoring copies leave out the last line, which contains the small production credit or its corresponding OCR noise. The complete outputs are available below so that this exclusion can be checked.
 
-## Why the errors matter
+## Which errors change the reading?
 
-Tesseract recovered the breast-lump warning in this run, although it misspelled “thickening.” The important omissions occurred elsewhere. It did not retain the heading “OBEY cancer’s danger signals” or the referral instruction “Go to a physician if you have.” Those phrases tell the viewer how to use the list. Without them, a searchable transcript retains symptoms while losing the direction to take those observations to a doctor.
-
-The closing instruction shows an even more specific problem:
-
-| Source wording | Tesseract output | Gemini output |
+| Part of the poster | Source wording | Tesseract output |
 | --- | --- | --- |
-| Do not wait for pain | of wait for pain | Do not wait for pain |
+| Heading | OBEY cancer’s danger signals | Missing |
+| Direction to seek care | Go to a physician if you have | Missing |
+| First warning | DOES NOT HEAL | COES ROT HEAL |
+| Closing instruction | Do not wait for pain | of wait for pain |
 
-The Tesseract version loses the explicit negation. It no longer clearly communicates the poster’s instruction to act before pain appears. It would be too strong to say that the garbled phrase becomes a coherent command to wait, but the original warning is no longer intact. This error matters more to my interpretation than an isolated misspelling because it changes the language that organizes the viewer’s response.
+The missing physician instruction is especially important. On the poster, “if you have” introduces the six warnings and gives them a purpose: they are reasons to seek medical attention. Tesseract starts with the first symptom instead. Someone using only that transcript would see a list of bodily changes without the sentence explaining what to do about them. The tool has lost the link between observing one’s body and consulting a doctor, which is central to my reading of this collection.
 
-The missing “OBEY” also affects the archive’s argument. That word gives the heading a commanding tone. A transcript can preserve many symptom terms while losing evidence of how the poster addresses its audience. Losing the referral instruction further weakens the connection between public observation and medical authority. Together, these omissions show why a general accuracy score is insufficient for deciding whether an OCR transcript represents this artifact well.
+The two errors involving “not” also need separate attention. In the first warning, “does not heal” identifies a sore that persists. “COES ROT HEAL” no longer clearly states that condition. At the bottom, “of wait for pain” loses the instruction not to wait. I would not read this garbled phrase as a clear command to delay care, but it no longer communicates the original warning either. These errors damage the conditions for action: what kind of change matters and when the viewer should respond.
 
-## Is it ready for this archive?
+Other mistakes have different consequences. The breast-lump warning is present, although “thickening” becomes “THKK-ENING.” Several list numbers turn into letters or other numbers. These mistakes make the transcript harder to read, but they do not remove the entire warning. The sponsor’s name is also badly misspelled. That could interfere with finding the poster through an institution’s name, even when a search for “breast” still succeeds. A single error rate combines all these problems; reading the output shows which uses of the archive each mistake could affect.
 
-Gemini preserved all the normalized main wording in this example. I can use that result to support a checked transcription, while keeping the full image visible so readers can examine typography, layout and imagery. The Tesseract output would need correction before it could serve as the archive’s published transcript. Its original output is useful as evidence of the tool’s limitations, rather than as a replacement for the source.
+## What the 0% result leaves out
 
-This comparison evaluates the classroom workflows as used: Tesseract received a processed image and Gemini received the original. It does not isolate the recognition engines under identical image conditions, and one poster cannot establish performance across the collection. The next extension is to test another poster and ask whether the same workflows preserve its important commands. I also plan to develop the historical comparisons across the seven artifacts and integrate more scholarship into the final paper.
+Gemini preserves “OBEY,” but the score does not tell us how that word looks. On the image it is large and visually distinct from the warning list. Our scoring removes capitalization, so even the difference between “OBEY” and “obey” does not affect the result. That is reasonable for checking wording, but it means the score cannot measure whether a transcript preserves the force of the heading. The body diagram and the lines linking it to the warnings are also outside this text comparison.
+
+The excluded production credit raises another question. Leaving it out makes the scores describe the main health message. However, this archive is specifically about WPA posters, so information about their production still matters. A 0% result on these 97 words cannot establish that a tool has preserved everything needed to document the object. I keep the creator and WPA information in the exhibit’s metadata and preserve the full image alongside the text.
+
+## What I would use
+
+For this poster, I would use the checked Gemini main text as the readable transcript and correct Tesseract’s output before publishing it. I would check the heading, the physician instruction and every warning against the image, especially the words defining timing or persistence. The original outputs belong in the analysis because they show what the tools actually produced.
+
+This result compares the classroom methods as I used them. The tools received differently processed images, so I cannot tell from this run whether Tesseract’s errors came from preprocessing, layout detection or recognition. Testing those possibilities would require changing one part of the setup at a time. For the next poster, I would keep the same comparison and ask whether its main instructions survive, rather than assume that Gemini’s 0% here settles the question for all seven objects.
 
 ## Read the checked reference and raw outputs
 
@@ -114,10 +121,10 @@ Do not wait for pain
 MADE BY WPA FEDERAL ART PROJECT NYC</pre>
 </details>
 
-## Method and records
+## Test records
 
-These results were recorded in my completed Colab notebook. The downloadable records preserve both raw outputs, final scores and the checked reference. The method record documents the different preprocessing, scoring scope and normalization. No recognized words were manually repaired in the scoring copies.
+The records below preserve the checked text, both original outputs and the calculation rules. I did not fix recognition errors in the copies used for scoring.
 
-- [Checked reference text]({{ '/assets/data/poster-ocr-reference.txt' | relative_url }})
-- [Raw outputs and scores]({{ '/assets/data/poster-ocr-results.json' | relative_url }})
-- [Method and limitations]({{ '/assets/data/poster-ocr-protocol.json' | relative_url }})
+- [Checked poster text]({{ '/assets/data/poster-ocr-reference.txt' | relative_url }})
+- [Original outputs and scores]({{ '/assets/data/poster-ocr-results.json' | relative_url }})
+- [Test settings and scoring rules]({{ '/assets/data/poster-ocr-protocol.json' | relative_url }})

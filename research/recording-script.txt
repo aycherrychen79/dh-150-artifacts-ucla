@@ -1,5 +1,5 @@
 Recording script — Seeking Cancer Care
-About four minutes with navigation. Directions in brackets are not spoken.
+Allow about four to five minutes with navigation. Directions in brackets are not spoken.
 
 [Start on the home page.]
 
@@ -27,10 +27,10 @@ Tesseract read the classroom’s processed black-and-white image. Gemini receive
 
 Against the same 97-word main-text reference, Tesseract had a word error rate of about 33 percent and a character error rate of about 17 percent. Gemini had zero on both measures after normalization. That comparison excludes the small production credit and ignores differences in capitalization, punctuation and spacing. It describes this one example, rather than showing that Gemini is always accurate.
 
-[Scroll to “Why the errors matter.”]
+[Scroll to “Which errors change the reading?”]
 
 The most interesting error is the final instruction. Tesseract changed “Do not wait for pain” into “of wait for pain,” losing the explicit negation. It also missed the heading and the direction to visit a physician.
 
-Those errors matter to my argument because they remove language that tells the viewer how to act. The transcript can retain symptom descriptions while losing the commands that connect those observations to medical care.
+Without the physician instruction, the list no longer explains what the viewer should do with a possible symptom. The first warning also changes “DOES NOT HEAL” into “COES ROT HEAL,” making the condition harder to understand. The errors affect both when someone should act and where they should turn.
 
-Gemini preserved the main wording in this run, but I would still keep the image beside the transcript and check important instructions on every new poster. Next, I plan to test another artifact, strengthen the comparisons across the collection, and bring more historical scholarship into the final paper.
+Gemini preserved the main wording, but the score ignores capitalization and cannot show how the large “OBEY” stands out from the symptom list. That is why the full image remains beside the transcript. Next, I plan to test another artifact, strengthen the comparisons across the collection, and bring more historical scholarship into the final paper.
