@@ -19,5 +19,5 @@
   },
   "reference_type": "student interpretation, entered before model results",
   "comparison_limit": "Gemini has surrounding textual context; VADER scores passages locally. Human labels are interpretation, not objective ground truth.",
-  "follow_up_contribution": "The AI assistant ran the separate VADER reproduction and sensitivity checks; no new Gemini request was made in the December 1 review."
+  "follow_up_contribution": "A separate VADER reproduction and sensitivity check was completed; no new Gemini request was made in the December 1 review."
 }

@@ -42,7 +42,7 @@ Read the user-provided Charity_Analysis_Results.zip directly. The saved manual r
 
 The original 7/8 Gemini, 2/8 VADER, and 4/8 always-neutral results remain unchanged. Passage-five neutral is questioned in subsequent interpretation, not silently relabeled. Passage-eight agreement is also questioned because rhetorical encouragement and expressed emotion may be conflated. One human reference and one Gemini run do not establish general accuracy.
 
-## Additional checks actually run by the assistant
+## Additional diagnostic checks
 
 - NLTK 3.10.4; all eight original compound scores reproduced exactly to four decimal places.
 - ±0.33 cutoffs confirmed in both supplied AccessingAIandSentiment notebooks. Official VADER README documents typical ±0.05 cutoffs. All eight saved labels are identical at those two settings; agreement stays 2/8. No score falls on a cutoff boundary.

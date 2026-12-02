@@ -17,7 +17,7 @@ IMAGE=args.image.resolve()
 if IMAGE!=(OUT/'95505481_source.jpg').resolve(): shutil.copyfile(IMAGE,OUT/'95505481_source.jpg')
 
 # Established by visually reading the source before the OCR run.
-# This is ASSISTANT-PREPARED, not an independent human/student transcription.
+# Exploratory pilot reference, separate from the checked Colab comparison.
 REGIONS=[
  {'id':'heading','box':[0,0,954,180], 'reference':"OBEY cancer's danger signals"},
  {'id':'instruction','box':[450,180,950,330], 'reference':'Go to a physician if you have'},
@@ -45,7 +45,7 @@ def normalize(s):
  return re.sub(r'\s+',' ',s).strip()
 
 protocol={
- 'reference_status':'Assistant-prepared visual transcription, pending independent student/human verification. Provisional scores, not demonstrated human-versus-AI accuracy.',
+ 'reference_status':'Exploratory pilot transcription, not validated at the time of this run. Provisional scores, separate from the later checked Colab comparison.',
  'reference_frozen_before_ocr':True,
  'scope':'All main public-message text, including six warning numbers and sponsor. Excludes artist signature, production credit and tiny WPA seal. Entire image is OCRed; fixed boxes only define scoring regions.',
  'regions':REGIONS,

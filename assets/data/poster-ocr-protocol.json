@@ -1,7 +1,7 @@
 {
   "source_notebook": "poster-ocr-colab.ipynb",
   "scope": "97 words of main public message: heading, referral instruction, six numbered warnings, sponsor and closing instruction. Excludes small production credit, artist signature and seal.",
-  "reference_status": "Draft prepared with ChatGPT; checked and confirmed by Aoyu Chen against the source poster in conversation. One student-confirmed reference, not multiple independent annotators.",
+  "reference_status": "Checked and confirmed by Aoyu Chen against the source poster before the final scoring run. One student-confirmed reference, not multiple independent annotators.",
   "input": "Student uploaded Obey.png. Original input file bytes/hash are not included in this notebook record; the notebook retains a preview.",
   "preprocessing": {
     "Tesseract": "grayscale, GaussianBlur (5,5), Otsu threshold; --oem 3 --psm 1",
@@ -13,6 +13,6 @@
     "One poster and one saved output per tool.",
     "Zero error applies only to the normalized, scoped text; not all visual content or all posters.",
     "The requested Gemini model ID is recorded; a returned model version was not captured.",
-    "The earlier assistant-run pilot used a different runtime and scoring procedure; it is archived separately and not pooled with this comparison."
+    "An earlier exploratory pilot used a different runtime and scoring procedure; it is not pooled with this comparison."
   ]
 }

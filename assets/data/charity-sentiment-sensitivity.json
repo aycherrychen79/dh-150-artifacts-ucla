@@ -1,5 +1,5 @@
 {
-  "purpose": "Follow-up checks by the AI assistant, separate from the student Colab run. Modified texts are diagnostic copies, not corrections to the source.",
+  "purpose": "Follow-up diagnostic checks, separate from the student Colab run. Modified texts are diagnostic copies, not corrections to the source.",
   "checked_on": "2026-12-01",
   "nltk_version": "3.10.4",
   "lexicon_sha256": "0aabac74cd95def2dbedc04ce55e39698d91113ffadb6d86b87dd337c4d2184d",

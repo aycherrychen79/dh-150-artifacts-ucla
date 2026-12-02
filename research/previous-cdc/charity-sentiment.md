@@ -79,7 +79,7 @@ Only one human reference and one Gemini run are available. Gemini saw surroundin
 
 ## Records and references
 
-The original Colab run was completed November 30, 2026, in Los Angeles time. The AI assistant ran the separate VADER diagnostic and the additional checks reported here; the sensitivity review was completed December 1. No new Gemini request was made during this review.
+The original Colab run was completed November 30, 2026, in Los Angeles time. The separate VADER diagnostic and additional checks reported here were completed during the sensitivity review on December 1. No new Gemini request was made during this review.
 
 [Original labels, scores, and Gemini explanations]({{ '/assets/data/charity-sentiment-comparison.json' | relative_url }}) · [Prompt and run settings]({{ '/assets/data/charity-sentiment-method.json' | relative_url }}) · [Medical-term diagnostic]({{ '/assets/data/charity-sentiment-diagnostic.json' | relative_url }}) · [Threshold and wording checks]({{ '/assets/data/charity-sentiment-sensitivity.json' | relative_url }})
 

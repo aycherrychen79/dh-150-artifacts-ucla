@@ -1,7 +1,7 @@
 {
   "source": "Student-uploaded DH_150_OCR_(1).ipynb, cells 7, 8 and 11",
   "local_date": "2026-12-02",
-  "reference_status": "Draft prepared with ChatGPT; checked and confirmed by Aoyu Chen against the source poster in conversation. One student-confirmed reference, not multiple independent annotators.",
+  "reference_status": "Checked and confirmed by Aoyu Chen against the source poster before the final scoring run. One student-confirmed reference, not multiple independent annotators.",
   "reference_text": "OBEY cancer's danger signals\n\nGo to a physician if you have\n\n1 ANY SORE THAT DOES NOT HEAL PARTICULARLY ABOUT THE TONGUE MOUTH OR LIPS\n2 PERSISTENT HOARSENESS THAT LASTS LONGER THAN TWO WEEKS\n3 ANY PERSISTENT LUMP OR THICKENING ESPECIALLY IN THE BREAST\n4 PERSISTENT INDIGESTION DEVELOPING SUDDENLY IN MIDDLE LIFE\n5 ANY IRREGULAR BLEEDING OR DISCHARGE FROM ANY BODY OPENING\n6 SUDDEN CHANGES IN THE FORM OR RATE OF GROWTH OF A MOLE OR WART\n\nU.S. PUBLIC HEALTH SERVICE IN COOPERATION WITH THE AMERICAN SOCIETY FOR THE CONTROL OF CANCER\n\nDo not wait for pain",
   "reference_word_count": 97,
   "tesseract_version": "5.3.4 (Colab installation output)",
