@@ -24,8 +24,6 @@ nav:
     url: /analyses/
   - title: Argument draft
     url: /paper/
-  - title: About
-    url: /about/
 
 collections:
   artifacts:

@@ -2,18 +2,19 @@
 title: AI analyses
 permalink: /analyses/
 layout: page
-subtitle: Manual and AI approaches compared, and whether each tool is ready for archives.
+subtitle: Comparing human and AI readings of the stories.
 ---
 {%- if site.analyses.size == 0 -%}
 <p>No analyses yet. Add one in Pages CMS under AI analyses.</p>
 {%- else -%}
-<ul class="rows">
+<p>Choose an analysis below to see its results and discussion.</p>
+<div class="analysis-directory">
 {%- for a in site.analyses -%}
-<li>
-<a href="{{ a.url | relative_url }}">{{ a.title }}</a>
-<span>{{ a.task_type }}</span>
-<span>{{ a.verdict }}</span>
-</li>
+<section>
+<h2>{{ a.title }}</h2>
+<p>{{ a.task_type }}. {{ a.ai_result }}</p>
+<p><a class="button" href="{{ a.url | relative_url }}">Read the full analysis and results →</a></p>
+</section>
 {%- endfor -%}
-</ul>
+</div>
 {%- endif -%}

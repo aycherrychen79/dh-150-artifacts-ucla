@@ -15,13 +15,17 @@
 <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
 <nav aria-label="Main">
 {%- for item in site.nav -%}
+{%- assign nav_url = item.url -%}
+{%- if item.url == "/analyses/" and site.analyses.size == 1 -%}
+{%- assign nav_url = site.analyses.first.url -%}
+{%- endif -%}
 {%- assign active = false -%}
 {%- if item.url == "/" -%}
 {%- if page.url == "/" -%}{%- assign active = true -%}{%- endif -%}
 {%- elsif page.url contains item.url -%}
 {%- assign active = true -%}
 {%- endif -%}
-<a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+<a href="{{ nav_url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>
 {%- endfor -%}
 </nav>
 </div>
