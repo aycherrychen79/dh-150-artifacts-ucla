@@ -66,6 +66,9 @@ content:
         label: Video or audio embed link (optional)
         type: string
         description: "Use the embed link from YouTube or SoundCloud, not the normal page link."
+      - name: content_note
+        label: Content warning (optional)
+        type: text
       - name: tags
         label: Tags
         type: string
@@ -136,12 +139,7 @@ content:
         description: "What limits or instructions did you need to get usable output?"
       - name: verdict
         label: Is this tool ready for use in archives?
-        type: select
-        options:
-          values:
-            - "Ready for archives"
-            - "Ready with guardrails"
-            - "Not ready"
+        type: string
       - name: body
         label: Qualitative comparison and discussion
         type: rich-text
@@ -153,13 +151,4 @@ content:
     fields:
       - name: body
         label: Paper text
-        type: rich-text
-
-  - name: about
-    label: About
-    type: file
-    path: about.md
-    fields:
-      - name: body
-        label: About the archive and the team
         type: rich-text

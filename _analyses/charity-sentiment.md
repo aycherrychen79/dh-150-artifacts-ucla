@@ -67,7 +67,7 @@ Gemini is useful for suggesting readings that I can check against the text. This
 
 For this archive, a usable suggestion needs a source quotation, an explanation of what the feeling concerns, and space for mixed or uncertain feelings. We also need to distinguish emotion from topics such as surgery and from purposes such as encouraging an audience. A second reader could help us see where the instructions or manual labels remain unclear. That additional annotation has not been done.
 
-The connection to the larger argument is direct. Charity describes action, fear, loss, and adjustment within the same account. The archive needs those details to explain what taking action involves. An emotional label should help someone find the account without replacing its meaning.
+For the larger project, the key question is how this account encourages an audience to engage with breast cancer risk. In passage five, Charity places stated fear beside her decision to act. The video later asks viewers to speak with a doctor. My close reading connects those parts: the story offers an example of acting while fear remains. The negative label can describe the passage’s emotional language without telling us what that passage contributes to the campaign’s appeal. An archive needs both the source and a description of that role; the label alone cannot supply it. This is an interpretation of the published account, not evidence that viewers actually sought care.
 
 ## Checks, limits, and research
 

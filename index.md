@@ -1,13 +1,13 @@
 ---
 title: Home
 layout: home
-subtitle: Personal stories about decisions, emotions, and support in the CDC’s Bring Your Brave campaign.
+subtitle: Six personal stories from the CDC’s Bring Your Brave campaign, and how they encourage young women to take action.
 ---
 
-Counting Cancer brings together six personal stories from the CDC’s Bring Your Brave campaign: Cassie, Marleah, Emily and Caroline, Cara, Charity, and Carletta. Some of these women have had breast cancer; others describe living with an inherited risk.
+Counting Cancer brings together six CDC personal-story entries: **Meagan, Jackie, Emily and Caroline, Cara, Charity, and Carletta**. They include women with breast cancer, women managing inherited risk, and a young woman whose breast lump was found to be benign.
 
-The campaign encourages women to understand their risk and take action. Read together, these stories give that message a broader meaning. Taking action can involve different medical choices, repeated care, help from other people, and feelings that continue after a decision. This archive argues that satisfaction, fear, and loss all belong in how we understand the campaign’s idea of bravery.
+The CDC uses these stories to address concerns that may make young women hesitate to seek information or care. The accounts explain why the issue may be relevant, show different ways to act, and make room for difficulty and asking for help. I argue that fear, hesitation, and imperfect outcomes are part of how the campaign encourages action.
 
-Charity’s exhibit is ready to explore below. It includes the original video, a note about her story, and a comparison of human and AI readings of its emotional tone. The other five entries and the final essay are still in progress.
+Charity’s exhibit is the first completed entry. It includes the original video, a close reading of how the story addresses its audience, and the completed sentiment comparison. The other five exhibits and the final essay are still in progress.
 
-Begin with [Charity’s story]({{ '/artifacts/charity/' | relative_url }}) or read the [sentiment analysis]({{ '/analyses/charity-sentiment/' | relative_url }}).
+[Explore Charity’s exhibit]({{ '/artifacts/charity/' | relative_url }}) · [Read the sentiment analysis]({{ '/analyses/charity-sentiment/' | relative_url }})
